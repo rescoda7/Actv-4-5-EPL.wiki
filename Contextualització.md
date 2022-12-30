@@ -11,7 +11,8 @@ La versió beta es va publicar el juliol del 2010 i la 1.0 va arribar 3 mesos de
 
 PyCharm Community Edition, la versió de codi obert de PyCharm, es va llançar el 22 d'octubre de 2013.
 
-La taula que es mostra a continuació conté les diferents versions que s'
+La taula que es mostra a continuació conté les diferents versions de PyCharm, amb la corresponent data de llançament, des de la seva creació fins al moment:
+
 
 
 # Enllaços externs
