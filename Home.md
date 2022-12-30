@@ -1,1 +1,1 @@
-Welcome to the Actv-4-5-EPL wiki!
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/PyCharm_Icon.svg/250px-PyCharm_Icon.svg.png)
