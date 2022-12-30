@@ -14,16 +14,16 @@ PyCharm Community Edition, la versió de codi obert de PyCharm, es va llançar e
 La taula que es mostra a continuació conté les diferents versions de PyCharm, la seva data de llançament i les notes de publicació corresponents, des de la seva creació fins al moment:
 | **Versió** | **Data de llançament** | **Notes de publicació** |
 | ---: | ---: | ---: |
-| 1.1.1 | 18 de gener de 2011 | No especificat |
-| 1.2.1 | 12 d'abril de 2011 | No especificat |
-| 1.5.4 | 29 d'agost de 2011 | No especificat |
-| 2.0.2 | 7 de febrer de 2012 | No especificat |
-| 2.5.2 | 29 de juny de 2012 | No especificat |
-| 2.6.3 | 26 d'octubre de 2012 | No especificat |
-| 2.7.4 | 11 de maig de 2016 | No especificat |
-| 2.5.2 | 29 de juny de 2012 | No especificat |
+| 1.1.1 | 18 de gener de 2011 | No especificades |
+| 1.2.1 | 12 d'abril de 2011 | No especificades |
+| 1.5.4 | 29 d'agost de 2011 | No especificades |
+| 2.0.2 | 7 de febrer de 2012 | No especificades |
+| 2.5.2 | 29 de juny de 2012 | No especificades |
+| 2.6.3 | 26 d'octubre de 2012 | No especificades |
+| 2.7.4 | 11 de maig de 2016 | No especificades |
 
-Nota: Fins la versió 2.7.4 (11 de maig de 2016), només es van llançar versions de PyCharm Professional Edition. Va ser a partir de la següent versió quan es van anar llançant, simultàniament, noves versions de PyCharm Community Edition.
+
+**Nota**: Fins la versió 2.7.4 (11 de maig de 2016), només es van llançar versions de PyCharm Professional Edition. Va ser a partir de la següent versió quan es van anar llançant, simultàniament, noves versions de PyCharm Community Edition.
 
 
 # Enllaços externs
