@@ -5,4 +5,9 @@ Està desenvolupat per **JetBrains** (anteriorment coneguda com **IntelliJ Softw
 
 Aquesta multiplataforma proporciona anàlisi de codi, un depurador gràfic, un provador d'unitats integrat, integració amb sistemes de control de versions (VCS) i suporta el desenvolupament web amb Django, així com la ciència de dades amb Anaconda. A més, disposa de versions per Windows, macOS i Linux.
 
-Per més informació, podeu visitar la [pàgina web oficial de PyCharm aquí🔗](https://www.jetbrains.com/pycharm/).
+
+# Enllaços externs
+Per més informació, podeu visitar els següents llocs web:
+* [Pàgina d'inici de PyCharm🔗](https://www.jetbrains.com/es-es/pycharm/)
+* [Fòrum comunitari de PyCharm🔗](https://intellij-support.jetbrains.com/hc/es-es/community/topics/200379535-PyCharm)
+* [GitHub de PyCharm Community Edition🔗](https://github.com/JetBrains/intellij-community/tree/master/python)
