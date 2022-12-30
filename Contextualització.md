@@ -1,1 +1,0 @@
-****# Descripció del projecte
