@@ -6,6 +6,14 @@ Està desenvolupat per **JetBrains** (anteriorment coneguda com **IntelliJ Softw
 A més, aquesta multiplataforma disposa de versions per Windows, macOS i Linux.
 
 
+# Característiques
+
+
+
+# Objectius i motivacions
+
+
+
 # Història
 La versió beta es va publicar el juliol del 2010 i la 1.0 va arribar 3 mesos després. La versió 2.0 es va publicar el 13 de desembre de 2011, la 3.0 el 24 de setembre de 2013 i la 4.0 el 19 de novembre de 2014.
 
@@ -51,6 +59,10 @@ La taula que es mostra a continuació conté les diferents versions de PyCharm, 
 | 2022.3 | 1 de desembre de 2022 | [Enllaç aquí🔗](https://youtrack.jetbrains.com/articles/PY-A-233538034/PyCharm-2022.3.1-223.8214.51-build-Release-Notes?_ga=2.120417544.1224234506.1672420405-98832769.1666186618&_gac=1.248943989.1671443048.Cj0KCQiAtICdBhCLARIsALUBFcFHskpAU8Gcv01fClIPBMXg9H3HMj1LcLmbIZZjyM5fyxXrRn-ApOUaApX-EALw_wcB&_gl=1*kokdzr*_ga*OTg4MzI3NjkuMTY2NjE4NjYxOA..*_ga_9J976DJZ68*MTY3MjQ0MjE1MC4xMS4xLjE2NzI0NDM0NjIuMjcuMC4w) |
 
 **Nota**: Fins la versió 2.7.4 (11 de maig de 2016), només es van llançar versions de PyCharm Professional Edition. Va ser a partir d'aquesta versió quan es van començar a llançar, simultàniament amb les anteriors, versions de PyCharm Community Edition.
+
+
+# Estat actual
+
 
 
 # Enllaços externs
