@@ -5,6 +5,12 @@ Està desenvolupat per **JetBrains** (anteriorment coneguda com **IntelliJ Softw
 
 A més, aquesta multiplataforma disposa de versions per Windows, macOS i Linux.
 
+També és important destacar que PyCharm es presenta en dues versions:
+* **PyCharm Community Edition**: L'edició comunitària de PyCharm és gratuïta i és de codi obert. Compta amb un suport total per a Python, incloent la visió del codi, capacitats de depuració, proves i molt més. Es pot utilitzar quan es vulgui i on vulgui, fins i tot a la feina (per ús comercial).
+El seu codi font forma part de la plataforma IntelliJ i es pot trobar a GitHub (enllaç aquí🔗)(https://github.com/JetBrains/intellij-community/tree/master/python), on també es pot bifurcar i modificar com es vulgui.
+
+* **PyCharm Professional Edition**: 
+
 |  | **PyCharm Professional Edition** | **PyCharm Community Edition** |
 | - | - | - |
 | Editor de Python intel·ligent | :white_check_mark: | :white_check_mark: |
