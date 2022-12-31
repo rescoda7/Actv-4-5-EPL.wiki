@@ -31,19 +31,16 @@ La taula que es mostra a continuació presenta les eines i les funcionalitats di
 
 # Característiques
 Llistat de les principals característiques de PyCharm:
-* Assistència i anàlisi de la codificació, amb completat de codi, ressaltat de sintaxi i errors, integració de linters i correccions ràpides.
-* Navegació pel projecte i el codi: vistes especialitzades del projecte, vistes de l'estructura de fitxers i salt ràpid entre fitxers, classes, mètodes i usos.
-* Refactorització de Python: inclou reanomenar, extreure mètode, introduir variable, introduir constant, tirar cap amunt i empènyer cap avall (entre altres).
-* Suport per a frameworks web: Django, web2py i Flask (només l'edició professional).
-* Depurador de Python integrat.
-* Proves unitàries integrades, amb cobertura de codi línia per línia.
-* Pitó de Motor d'Aplicació de Google desenvolupament (només l'edició professional).
-* Integració del control de versions: interfície d'usuari unificada per a Mercurial, Git, Subversion, Perforce i CVS amb llistes de canvis i fusió.
-* Suport per a eines científiques com matplotlib, numpy i scipy (només l'edició professional).
+* **Editor intel·ligent**: Ja integrat dins de l'aplicació, permet que el programador pugui comprendre i llegir de manera molt més ràpida i eficient tant el seu propi codi com el desenvolupat per altres persones.
+* **Depurador integrat**: Permet revisar, provar i corregir cadascuna de les línies de codi que s'han escrit.
+* **Vistes**: Ofereix l'oportunitat de navegar dins dels programes per cercar segments específics, mostra l'estructura general del projecte i, a més, disposa d'una lent que permet localitzar elements clau en poc temps.
+* **Refactorització**: Permet examinar i canviar l'estructura del codi sense fer malbé o canviar el resultat final esperat. D'aquesta maner, es millora l'exercici del sistema, aprofitant tots els recursos disponibles.
+* Plantilles: Inclou un conjunt de plantilles que ens permetran crear segments de codi sense massa esforç.
+* **Característiques especials**: Contribueixen a millorar el treball dels programadors que desenvolupen projectes més exigents (només disponibles en les edicions per a ús professional).
 
 
 # Objectius i motivacions
-
+L'objectiu principal de PyCharm és **optimitzar el desenvolupament a Python** i generar un entorn on s'integrin tots els elements necessaris per construir des d'aplicacions senzilles fins a projectes de gran envergadura.
 
 
 # Història
