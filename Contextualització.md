@@ -6,10 +6,10 @@ Està desenvolupat per **JetBrains** (anteriorment coneguda com **IntelliJ Softw
 A més, aquesta multiplataforma disposa de versions per Windows, macOS i Linux.
 
 També és important destacar que PyCharm es presenta en dues versions:
-* **PyCharm Community Edition**: L'edició comunitària de PyCharm és gratuïta i està basada en codi obert. Compta amb un suport total per a Python, incloent la visió del codi, capacitats de depuració, proves i molt més. Es pot utilitzar quan es vulgui i on es vulgui, fins i tot a la feina (per ús comercial).
-El seu codi font forma part de la plataforma IntelliJ i es pot [trobar a GitHub](https://github.com/JetBrains/intellij-community/tree/master/python), on també es pot bifurcar i modificar com es desitji.
+* **PyCharm Community Edition**: L'edició comunitària de PyCharm és gratuïta i està basada en codi obert. Disposa d'un suport total per a Python, inclosa la visió del codi, capacitats de depuració, proves i molt més. Es pot utilitzar quan es vulgui i on es vulgui, fins i tot a la feina (per ús comercial).
+El seu codi font forma part de la plataforma IntelliJ i es pot [trobar a GitHub](https://github.com/JetBrains/intellij-community/tree/master/python), on també es pot bifurcar i modificar com es desitgi.
 
-* **PyCharm Professional Edition**: L'edició professional de PyCharm compta amb un suport incorporat per a múltiples tecnologies amb l'objectiu de fer més productiu al programador dins de diversos fluxos de treball de Python. A més, inclou suport per a marcs web de Python, ciència de dades, desenvolupament remot i perfiladors de Python (entre altres). Com a conceqüència, aquest és un producte comercial i requereix d'una subscripció per poder utilitzar-lo després del període de prova gratuït de 30 dies que s'ofereix.
+* **PyCharm Professional Edition**: L'edició professional de PyCharm compta amb un suport incorporat per a múltiples tecnologies amb l'objectiu de fer més productiu al programador dins de diversos fluxos de treball de Python. A més, inclou suport per a marcs web de Python, ciència de dades, desenvolupament remot i perfiladors de Python (entre altres). Com a conseqüència, aquest és un producte comercial i requereix una subscripció per poder utilitzar-lo després del període de prova gratuït de 30 dies que s'ofereix.
 
 La taula que es mostra a continuació presenta les eines i les funcionalitats disponibles en cadascuna de les edicions de PyCharm:
 
@@ -28,13 +28,12 @@ La taula que es mostra a continuació presenta les eines i les funcionalitats di
 | Suport per a bases de dades i SQL | :white_check_mark: | :x: |
 
 
-
 # Característiques
 Llistat de les principals característiques de PyCharm:
 * **Editor intel·ligent**: Ja integrat dins de l'aplicació, permet que el programador pugui comprendre i llegir de manera molt més ràpida i eficient tant el seu propi codi com el desenvolupat per altres persones.
 * **Depurador integrat**: Permet revisar, provar i corregir cadascuna de les línies de codi que s'han escrit.
 * **Vistes**: Ofereix l'oportunitat de navegar dins dels programes per cercar segments específics, mostra l'estructura general del projecte i, a més, disposa d'una lent que permet localitzar elements clau en poc temps.
-* **Refactorització**: Permet examinar i canviar l'estructura del codi sense fer malbé o canviar el resultat final esperat. D'aquesta maner, es millora l'exercici del sistema, aprofitant tots els recursos disponibles.
+* **Refactorització**: Permet examinar i canviar l'estructura del codi sense fer malbé o canviar el resultat final esperat. D'aquesta manera, es millora l'exercici del sistema, aprofitant tots els recursos disponibles.
 * Plantilles: Inclou un conjunt de plantilles que ens permetran crear segments de codi sense massa esforç.
 * **Característiques especials**: Contribueixen a millorar el treball dels programadors que desenvolupen projectes més exigents (només disponibles en les edicions per a ús professional).
 
@@ -91,7 +90,7 @@ La taula que es mostra a continuació conté les diferents versions de PyCharm, 
 
 
 # Estat actual
-La versió en la que es troba PyCharm en l'actualitat és la 2022.3 (llançada l'1 de desembre de 2022). Les principals novetats que s'incorpore són una nova solució ´Setting Sync´, una nova forma de gestionar els paquets Conda i una millora en l'experiència d'usuari pels DataFrames de pandas.
+La versió en la que es troba PyCharm en l'actualitat és la 2022.3 (llançada l'1 de desembre de 2022). Les principals novetats que s'incorpore són una nova solució *Setting Sync*, una nova forma de gestionar els paquets Conda i una millora en l'experiència d'usuari pels DataFrames de pandas.
 
 
 # Enllaços externs
