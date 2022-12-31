@@ -29,7 +29,7 @@ La taula que es mostra a continuació presenta les eines i les funcionalitats di
 
 
 # Característiques
-Llistat de les principals característiques de PyCharm:
+A continuació, es mostra un llistat de les principals característiques de PyCharm:
 * **Editor intel·ligent**: Ja integrat dins de l'aplicació, permet que el programador pugui comprendre i llegir de manera molt més ràpida i eficient tant el seu propi codi com el desenvolupat per altres persones.
 * **Depurador integrat**: Permet revisar, provar i corregir cadascuna de les línies de codi que s'han escrit.
 * **Vistes**: Ofereix l'oportunitat de navegar dins dels programes per cercar segments específics, mostra l'estructura general del projecte i, a més, disposa d'una lent que permet localitzar elements clau en poc temps.
