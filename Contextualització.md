@@ -13,7 +13,7 @@ El seu codi font forma part de la plataforma IntelliJ i es pot [trobar a GitHub]
 
 La taula que es mostra a continuació presenta les eines i les funcionalitats disponibles en cadascuna de les edicions de PyCharm:
 
-|  | **PyCharm Professional Edition** | **PyCharm Community Edition** |
+|  | ![PyCharmProfessionalEdition_Icon](https://user-images.githubusercontent.com/76744462/210135179-eb6d74a3-db6b-46d6-b97a-e5e1c7d6b823.png) **PyCharm Professional Edition** | ![PyCharmCommunitiEdition_Icon](https://user-images.githubusercontent.com/76744462/210135210-5fc9d5fd-b13e-4acc-927c-90f23e369016.png) **PyCharm Community Edition** |
 | - | - | - |
 | Editor de Python intel·ligent | :white_check_mark: | :white_check_mark: |
 | Depurador gràfic i executor de proves | :white_check_mark: | :white_check_mark: |
