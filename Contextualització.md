@@ -7,21 +7,18 @@ A més, aquesta multiplataforma disposa de versions per Windows, macOS i Linux.
 
 |  | **PyCharm Professional Edition** | **PyCharm Community Edition** |
 | - | - | - |
-| Editor de Python intel·ligent |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
+| Editor de Python intel·ligent | :white_check_mark: | :white_check_mark: |
+| Depurador gràfic i executor de proves | :white_check_mark: | :white_check_mark: |
+| Navegació i refactorització | :white_check_mark: | :white_check_mark: |
+| Inspeccions de codi | :white_check_mark: | :white_check_mark: |
+| Compatibilitat amb VCS | :white_check_mark: | :white_check_mark: |
+| Eines científiques | :white_check_mark: | :x: |
+| Desenvolupament web | :white_check_mark: | :x: |
+| Marcs de treball web Python | :white_check_mark: | :x: |
+| Perfilador Python | :white_check_mark: | :x: |
+| Capacitats per a desenvolupament remot | :white_check_mark: | :x: |
+| Suport per a bases de dades i SQL | :white_check_mark: | :x: |
+
 
 
 # Característiques
