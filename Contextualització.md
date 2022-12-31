@@ -30,7 +30,16 @@ La taula que es mostra a continuació presenta les eines i les funcionalitats di
 
 
 # Característiques
-
+Llistat de les principals característiques de PyCharm:
+* Assistència i anàlisi de la codificació, amb completat de codi, ressaltat de sintaxi i errors, integració de linters i correccions ràpides.
+* Navegació pel projecte i el codi: vistes especialitzades del projecte, vistes de l'estructura de fitxers i salt ràpid entre fitxers, classes, mètodes i usos.
+* Refactorització de Python: inclou reanomenar, extreure mètode, introduir variable, introduir constant, tirar cap amunt i empènyer cap avall (entre altres).
+* Suport per a frameworks web: Django, web2py i Flask (només l'edició professional).
+* Depurador de Python integrat.
+* Proves unitàries integrades, amb cobertura de codi línia per línia.
+* Pitó de Motor d'Aplicació de Google desenvolupament (només l'edició professional).
+* Integració del control de versions: interfície d'usuari unificada per a Mercurial, Git, Subversion, Perforce i CVS amb llistes de canvis i fusió.
+* Suport per a eines científiques com matplotlib, numpy i scipy (només l'edició professional).
 
 
 # Objectius i motivacions
