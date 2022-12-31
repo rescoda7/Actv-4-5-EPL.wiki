@@ -5,6 +5,24 @@ Està desenvolupat per **JetBrains** (anteriorment coneguda com **IntelliJ Softw
 
 A més, aquesta multiplataforma disposa de versions per Windows, macOS i Linux.
 
+|  | **PyCharm Professional Edition** | **PyCharm Community Edition** |
+| - | - | - |
+| Editor de Python intel·ligent |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+
 
 # Característiques
 
