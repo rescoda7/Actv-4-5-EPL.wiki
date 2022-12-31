@@ -9,7 +9,7 @@ També és important destacar que PyCharm es presenta en dues versions:
 * **PyCharm Community Edition**: L'edició comunitària de PyCharm és gratuïta i està basada en codi obert. Compta amb un suport total per a Python, incloent la visió del codi, capacitats de depuració, proves i molt més. Es pot utilitzar quan es vulgui i on es vulgui, fins i tot a la feina (per ús comercial).
 El seu codi font forma part de la plataforma IntelliJ i es pot [trobar a GitHub](https://github.com/JetBrains/intellij-community/tree/master/python), on també es pot bifurcar i modificar com es desitji.
 
-* **PyCharm Professional Edition**: L'edició professional de PyCharm compta amb un suport incorporat per a múltiples tecnologies amb l'objectiu de fer més productiu al prgogramador dins de diversos fluxos de treball de Python. A més, inclou suport per a marcs web de Python, ciència de dades, desenvolupament remot i perfiladors de Python (entre altres). Com a conceqüència, aquest és un producte comercial i requereix d'una subscripció per poder utilitzar-lo després del període de prova gratuït de 30 dies que s'ofereix.
+* **PyCharm Professional Edition**: L'edició professional de PyCharm compta amb un suport incorporat per a múltiples tecnologies amb l'objectiu de fer més productiu al programador dins de diversos fluxos de treball de Python. A més, inclou suport per a marcs web de Python, ciència de dades, desenvolupament remot i perfiladors de Python (entre altres). Com a conceqüència, aquest és un producte comercial i requereix d'una subscripció per poder utilitzar-lo després del període de prova gratuït de 30 dies que s'ofereix.
 
 La taula que es mostra a continuació presenta les eines i les funcionalitats disponibles en cadascuna de les edicions de PyCharm:
 
