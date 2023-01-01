@@ -21,3 +21,23 @@ Per obtenir més informació sobre les diferents opcions de subscripció que s'o
 ## **PyCharm Professional Edition**
 
 Aquesta edició de PyCharm està distribuïda sota una llicència **Apache (versió 2.0)**, amb el codi font complet [disponible a Github](https://github.com/JetBrains/intellij-community/tree/master/python).
+
+La llicència d'Apache és un acord de llicència de programari de codi obert i gratuït (FOSS) d'Apache Software Foundation (ASF). L'acord estipula els termes d'ús, reproducció, modificació i distribució de qualsevol software que es publiqui sota la llicència d'Apache.
+
+A continuació es mostren algunes de les especificacions principals de l'Apache License 2.0:
+
+* El software es pot utilitzar, reproduir, modificar, distribuir o vendre lliurement.
+
+* El software es pot combinar amb altres productes i distribuir o vendre com a paquets.
+
+* Els productes derivats o modificats de programari amb llicència es poden distribuir sota altres llicències.
+
+* El programari Apache no es pot redistribuir sense atribució.
+
+* Cal redistribuir una còpia de la llicència juntament amb qualsevol programari Apache.
+
+* Les contribucions externes al programari s'han de publicar sota els termes de l'ASF (tret que s'especifiqui explícitament el contrari).
+
+Tot el programari ASF s'ha de publicar sota la llicència d'Apache (tret que s'especifiqui el contrari). El model de llicència també està disponible gratuïtament perquè el facin servir desenvolupadors aliens a ASF. Apache License 2.0 i GNU General Public License (GPL) versió 3 es consideren compatibles, la qual cosa significa que els desenvolupadors podran barrejar lliurement el codi del programari publicat sota aquestes llicències. No obstant això, el programari resultant s'ha de publicar amb GPL v. 3. Les versions anteriors dels models de llicència es consideren incompatibles.
+
+Per visualitzar la llicència al complet i obtenir més informació sobre aquesta, podeu visitar la seva pàgina oficial[aquest ellnaç](https://www.apache.org/licenses/LICENSE-2.0).
