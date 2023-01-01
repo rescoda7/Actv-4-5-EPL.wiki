@@ -102,7 +102,15 @@ La taula que es mostra a continuació conté les diferents versions de PyCharm, 
 
 # Estat actual
 
-La versió en la que es troba PyCharm en l'actualitat és la 2022.3 (llançada l'1 de desembre de 2022). Les principals novetats que incorpora són una nova solució *Setting Sync*, una nova forma de gestionar els paquets Conda i una millora en l'experiència d'usuari pels DataFrames de pandas.
+La versió en la que es troba PyCharm en l'actualitat és la 2022.3 (llançada l'1 de desembre de 2022).
+
+Les principals novetats que incorpora són les següents:
+
+* **Nova solució *Setting Sync***: El nou complement *Settings Sync* és capaç de sincronitzar la majoria dels paràmetres compartibles de la plataforma, els complements inclosos i els de tercers.
+
+* **Nova forma de gestionar els paquets Conda**: Ara es pot cercar, instal·lar, actualitzar i eliminar els paquets de Conda directament a la finestra d'eines Python Packages (que és molt més ràpid que anar a la configuració de l'IDE).
+
+* **Millora de lexperiència d'usuari per als DataFrame de pandas**: Ara es pot triar la vista per al DataFrame, ocultar les columnes, utilitzar la paginació per veure les files i exportar el DataFrame en diversos formats.
 
 Per més informació sobré la última versió de PyCharm, podeu visitar [aquest enllaç](https://www.jetbrains.com/es-es/pycharm/whatsnew/).
 
