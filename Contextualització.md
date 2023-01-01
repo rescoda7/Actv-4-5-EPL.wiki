@@ -1,4 +1,5 @@
 # Descripció del projecte
+
 **PyCharm** és un entorn integrat de desenvolupament (IDE) utilitzat en programació informàtica i destinat a la creació de software a partir del llenguatge de programació Python, el qual disposa d'un conjunt d'eines i de funcionalitats que facilitaran la seva utilització i, consegüentment, la creació de programari.
 
 Està desenvolupat per **JetBrains** (anteriorment coneguda com **IntelliJ Software**), una companyia de desenvolupament de software fundada l'any 2000 a Praga (República Txeca) pels desenvolupadors de programari Sergey Dmitriev, Valentin Kipyatkov i Eugene Belyaev. Actualment, ofereix una família estesa d'IDEs per diversos llenguatges de programació com per exemple Java, Python o C (entre altres) i compta amb gairebé 2000 empleats distribuïts en les seves oficines.
@@ -6,6 +7,7 @@ Està desenvolupat per **JetBrains** (anteriorment coneguda com **IntelliJ Softw
 A més, aquesta multiplataforma disposa de versions per Windows, macOS i Linux.
 
 També és important destacar que PyCharm es presenta en dues versions:
+
 * **PyCharm Community Edition**: L'edició comunitària de PyCharm és gratuïta i està basada en codi obert. Disposa d'un suport total per a Python, inclosa la visió del codi, capacitats de depuració, proves i molt més. Es pot utilitzar quan es vulgui i on es vulgui, fins i tot a la feina (per ús comercial).
 El seu codi font forma part de la plataforma IntelliJ i es pot [trobar a GitHub](https://github.com/JetBrains/intellij-community/tree/master/python), on també es pot bifurcar i modificar com es desitgi.
 
@@ -29,20 +31,29 @@ La taula que es mostra a continuació presenta les eines i les funcionalitats di
 
 
 # Característiques
+
 A continuació, es mostra un llistat de les principals característiques de PyCharm:
-* **Editor intel·ligent**: Ja integrat dins de l'aplicació, permet que el programador pugui comprendre i llegir de manera molt més ràpida i eficient tant el seu propi codi com el desenvolupat per altres persones.
+
+* **Editor intel·ligent**: Ja integrat dins de l'aplicació, permet que el programador pugui llegir i comprendre de manera molt més ràpida i eficient tant el seu propi codi com el desenvolupat per altres persones.
+
 * **Depurador integrat**: Permet revisar, provar i corregir cadascuna de les línies de codi que s'han escrit.
-* **Vistes**: Ofereix l'oportunitat de navegar dins dels programes per cercar segments específics, mostra l'estructura general del projecte i, a més, disposa d'una lent que permet localitzar elements clau en poc temps.
+
+* **Vistes**: Ofereix l'oportunitat de navegar dins dels programes per cercar segments específics, mostra l'estructura general del projecte i, a més, disposa d'una lent que permet localitzar elements clau en molt poc temps.
+
 * **Refactorització**: Permet examinar i canviar l'estructura del codi sense fer malbé o canviar el resultat final esperat. D'aquesta manera, es millora l'exercici del sistema, aprofitant tots els recursos disponibles.
-* **Plantilles**: Inclou un conjunt de plantilles que ens permetran crear segments de codi sense massa esforç.
+
+* **Plantilles**: Inclou un conjunt de plantilles que permetran crear segments de codi sense massa esforç.
+
 * **Característiques especials**: Contribueixen a millorar el treball dels programadors que desenvolupen projectes més exigents (només disponibles en les edicions per a ús professional).
 
 
 # Objectius i motivacions
+
 L'objectiu principal de PyCharm és **optimitzar el desenvolupament a Python** i generar un entorn on s'integrin tots els elements necessaris per construir des d'aplicacions senzilles fins a projectes de gran envergadura.
 
 
 # Història
+
 La versió beta es va publicar el juliol del 2010 i la 1.0 va arribar 3 mesos després. La versió 2.0 es va publicar el 13 de desembre de 2011, la 3.0 el 24 de setembre de 2013 i la 4.0 el 19 de novembre de 2014.
 
 PyCharm Community Edition, la versió de codi obert de PyCharm, es va llançar el 22 d'octubre de 2013.
@@ -90,13 +101,16 @@ La taula que es mostra a continuació conté les diferents versions de PyCharm, 
 
 
 # Estat actual
+
 La versió en la que es troba PyCharm en l'actualitat és la 2022.3 (llançada l'1 de desembre de 2022). Les principals novetats que incorpora són una nova solució *Setting Sync*, una nova forma de gestionar els paquets Conda i una millora en l'experiència d'usuari pels DataFrames de pandas.
 
 Per més informació sobré la última versió de PyCharm, podeu visitar [aquest enllaç](https://www.jetbrains.com/es-es/pycharm/whatsnew/).
 
 
 # Enllaços externs
+
 Per més informació, podeu visitar els següents llocs web:
+
 * [Pàgina d'inici de PyCharm🔗](https://www.jetbrains.com/es-es/pycharm/)
 * [Fòrum de la comunitat de PyCharm🔗](https://intellij-support.jetbrains.com/hc/es-es/community/topics/200379535-PyCharm)
 * [GitHub de PyCharm Community Edition🔗](https://github.com/JetBrains/intellij-community/tree/master/python)
