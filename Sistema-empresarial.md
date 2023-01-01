@@ -13,6 +13,7 @@ La taula que es mostra a continuació presenta les diferents opcions de subscrip
 
 **Notes**:
 * La factura anual de la subscripció per a **organitzacions** que es mostra en la taula anterior, tan sols fa referència al primer any. Si es decidís aumentar el contracte del servei per segon any consecutiu, la factura anual es veuria reduïda a 199€ (240,79€ amb IVA) per usuari. A més, si es decidís aumentar el contracte novament, la factura anual es reduiria a 149€ (180,29€ amb IVA) per usuari. Del tercer any en endavant, el preu anual de la subscripció per a organitzacions seria el mateix que aquest últim.
+
 * La factura anual de la subscripció per a **ús particular** que es mostra en la taula anterior, tan sols fa referència al primer any. Si es decidís aumentar el contracte del servei per segon any consecutiu, la factura anual es veuria reduïda a 79€ (95,59€ amb IVA) per usuari. A més, si es decidís aumentar el contracte novament, la factura anual es reduiria a 59€ (71,39€ amb IVA) per usuari. Del tercer any en endavant, el preu anual de la subscripció per a ús particular seria el mateix que aquest últim.
 
 Per obtenir més informació sobre les diferents opcions de subscripció que s'ofereixen, podeu visitar [aquest ellnaç](https://www.jetbrains.com/es-es/pycharm/buy/#commercial).
