@@ -8,15 +8,15 @@ La taula que es mostra a continuació presenta les diferents opcions de subscrip
 
 |  | Facturació anual | Facturació mensual |
 | - | - | - |
-| **Per a organitzacions** | 249€ (301,29€ amb IVA) per usuari. [Comprar🔗](https://www.jetbrains.com/shop/customer) | 24,90€ (30,13€ amb IVA) per usuari. [Comprar🔗](https://www.jetbrains.com/shop/customer) |
-| **Per a ús particular** | 99€ (119,79€ amb IVA). [Comprar🔗](https://www.jetbrains.com/shop/customer) | 9,90€ (11,98€ amb IVA). [Comprar🔗](https://www.jetbrains.com/shop/customer) |
+| **Per a organitzacions** | 249€ (301,29€ amb IVA) per usuari | 24,90€ (30,13€ amb IVA) per usuari |
+| **Per a ús particular** | 99€ (119,79€ amb IVA) | 9,90€ (11,98€ amb IVA) |
 
 **Notes**:
 * La factura anual de la subscripció per a **organitzacions** que es mostra en la taula anterior, tan sols fa referència al primer any. Si es decidís aumentar el contracte del servei per segon any consecutiu, la factura anual es veuria reduïda a 199€ (240,79€ amb IVA) per usuari. A més, si es decidís aumentar el contracte novament, la factura anual es reduiria a 149€ (180,29€ amb IVA) per usuari. Del tercer any en endavant, el preu anual de la subscripció per a organitzacions seria el mateix que aquest últim.
 
 * La factura anual de la subscripció per a **ús particular** que es mostra en la taula anterior, tan sols fa referència al primer any. Si es decidís aumentar el contracte del servei per segon any consecutiu, la factura anual es veuria reduïda a 79€ (95,59€ amb IVA) per usuari. A més, si es decidís aumentar el contracte novament, la factura anual es reduiria a 59€ (71,39€ amb IVA) per usuari. Del tercer any en endavant, el preu anual de la subscripció per a ús particular seria el mateix que aquest últim.
 
-Per obtenir més informació sobre les diferents opcions de subscripció que s'ofereixen, podeu visitar [aquest ellnaç](https://www.jetbrains.com/es-es/pycharm/buy/#commercial).
+Per poder sol·licitar qualsevol subscripció o obtenir-ne més informació, podeu visitar [aquest ellnaç](https://www.jetbrains.com/es-es/pycharm/buy/#commercial).
 
 ## **PyCharm Professional Edition**
 
