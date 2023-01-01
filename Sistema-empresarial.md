@@ -22,7 +22,7 @@ La taula que es mostra a continuació presenta les eines i les funcionalitats di
 | Capacitats per a desenvolupament remot | :white_check_mark: | :x: |
 | Suport per a bases de dades i SQL | :white_check_mark: | :x: |
 
-Per obtenir més informació sobre les funcionalitats que s'ofereixen, podeu visitar [aquest enllaç](https://www.jetbrains.com/es-es/pycharm/features/)
+Per obtenir més informació sobre les funcionalitats que s'ofereixen, podeu visitar [aquest enllaç](https://www.jetbrains.com/es-es/pycharm/features/).
 
 
 # Licències
