@@ -110,7 +110,7 @@ Les principals novetats que incorpora són les següents:
 
 * **Nova forma de gestionar els paquets Conda**: Ara es pot cercar, instal·lar, actualitzar i eliminar els paquets de Conda directament a la finestra d'eines Python Packages (que és molt més ràpid que anar a la configuració de l'IDE).
 
-* **Millora de lexperiència d'usuari per als DataFrame de pandas**: Ara es pot triar la vista per al DataFrame, ocultar les columnes, utilitzar la paginació per veure les files i exportar el DataFrame en diversos formats.
+* **Millora de l'experiència d'usuari per als DataFrame de pandas**: Ara es pot triar la vista per al DataFrame, ocultar les columnes, utilitzar la paginació per veure les files i exportar el DataFrame en diversos formats.
 
 Per més informació sobré la última versió de PyCharm, podeu visitar [aquest enllaç](https://www.jetbrains.com/es-es/pycharm/whatsnew/).
 
