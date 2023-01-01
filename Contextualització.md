@@ -34,7 +34,7 @@ A continuació, es mostra un llistat de les principals característiques de PyCh
 * **Depurador integrat**: Permet revisar, provar i corregir cadascuna de les línies de codi que s'han escrit.
 * **Vistes**: Ofereix l'oportunitat de navegar dins dels programes per cercar segments específics, mostra l'estructura general del projecte i, a més, disposa d'una lent que permet localitzar elements clau en poc temps.
 * **Refactorització**: Permet examinar i canviar l'estructura del codi sense fer malbé o canviar el resultat final esperat. D'aquesta manera, es millora l'exercici del sistema, aprofitant tots els recursos disponibles.
-* Plantilles: Inclou un conjunt de plantilles que ens permetran crear segments de codi sense massa esforç.
+* **Plantilles**: Inclou un conjunt de plantilles que ens permetran crear segments de codi sense massa esforç.
 * **Característiques especials**: Contribueixen a millorar el treball dels programadors que desenvolupen projectes més exigents (només disponibles en les edicions per a ús professional).
 
 
