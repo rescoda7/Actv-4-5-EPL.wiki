@@ -2,7 +2,7 @@
 
 ## **PyCharm Professional Edition**
 
-Aquesta edició de PyCharm està llançada sota una llicència **propietària**. Consegüentment, requereix una subscripció per poder fer-ne ús després del període de prova gratuït de 30 dies que s'ofereix.
+Aquesta edició de PyCharm està distribuïda sota una llicència **propietària**. Consegüentment, requereix una subscripció per poder fer-ne ús després del període de prova gratuït de 30 dies que s'ofereix.
 
 La taula que es mostra a continuació presenta les diferents opcions de subscripció que brinda la commpanyia, juntament amb el seu preu corresponent:
 
@@ -16,3 +16,7 @@ La taula que es mostra a continuació presenta les diferents opcions de subscrip
 * La factura anual de la subscripció per a **ús particular** que es mostra en la taula anterior, tan sols fa referència al primer any. Si es decidís aumentar el contracte del servei per segon any consecutiu, la factura anual es veuria reduïda a 79€ (95,59€ amb IVA) per usuari. A més, si es decidís aumentar el contracte novament, la factura anual es reduiria a 59€ (71,39€ amb IVA) per usuari. Del tercer any en endavant, el preu anual de la subscripció per a ús particular seria el mateix que aquest últim.
 
 Per obtenir més informació sobre les diferents opcions de subscripció que s'ofereixen, podeu visitar [aquest ellnaç](https://www.jetbrains.com/es-es/pycharm/buy/#commercial).
+
+## **PyCharm Professional Edition**
+
+Aquesta edició de PyCharm està distribuïda sota una llicència **Apache (versió 2.0)**, amb el codi font complet [disponible a Github](https://github.com/JetBrains/intellij-community/tree/master/python).
