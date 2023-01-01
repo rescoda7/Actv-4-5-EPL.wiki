@@ -40,4 +40,4 @@ A continuació es mostren algunes de les especificacions principals de l'Apache 
 
 Tot el programari ASF s'ha de publicar sota la llicència d'Apache (tret que s'especifiqui el contrari). El model de llicència també està disponible gratuïtament perquè el facin servir desenvolupadors aliens a ASF. Apache License 2.0 i GNU General Public License (GPL) versió 3 es consideren compatibles, la qual cosa significa que els desenvolupadors podran barrejar lliurement el codi del programari publicat sota aquestes llicències. No obstant això, el programari resultant s'ha de publicar amb GPL v. 3. Les versions anteriors dels models de llicència es consideren incompatibles.
 
-Per visualitzar la llicència al complet i obtenir més informació sobre aquesta, podeu visitar la seva pàgina oficial[aquest ellnaç](https://www.apache.org/licenses/LICENSE-2.0).
+Per visualitzar la llicència al complet i obtenir més informació sobre aquesta, podeu visitar la seva pàgina oficial en [aquest ellnaç](https://www.apache.org/licenses/LICENSE-2.0).
