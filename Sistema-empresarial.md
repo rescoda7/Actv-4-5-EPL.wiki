@@ -1,6 +1,6 @@
 # Productes o serveis oferits
 
-**PyCharm **és un entorn integrat de desenvolupament (IDE) utilitzat en programació informàtica i destinat a la creació de software a partir del llenguatge de programació Python, el qual disposa d'un conjunt d'eines i de funcionalitats que facilitaran la seva utilització i, consegüentment, la creació de programari.
+**PyCharm** és un entorn integrat de desenvolupament (IDE) utilitzat en programació informàtica i destinat a la creació de software a partir del llenguatge de programació Python, el qual disposa d'un conjunt d'eines i de funcionalitats que facilitaran la seva utilització i, consegüentment, la creació de programari.
 
 El seu principal objectiu és **optimitzar el desenvolupament a Python** i generar un entorn on s'integrin tots els elements necessaris per construir des d'aplicacions senzilles fins a projectes de gran envergadura.
 
@@ -21,6 +21,8 @@ La taula que es mostra a continuació presenta les eines i les funcionalitats di
 | Perfilador Python | :white_check_mark: | :x: |
 | Capacitats per a desenvolupament remot | :white_check_mark: | :x: |
 | Suport per a bases de dades i SQL | :white_check_mark: | :x: |
+
+Per obtenir més informació sobre les funcionalitats que s'ofereixen, podeu visitar [aquest enllaç](https://www.jetbrains.com/es-es/pycharm/features/)
 
 
 # Licències
