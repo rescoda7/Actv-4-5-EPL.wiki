@@ -112,5 +112,7 @@ Per més informació sobré la última versió de PyCharm, podeu visitar [aquest
 Per més informació, podeu visitar els següents llocs web:
 
 * [Pàgina d'inici de PyCharm🔗](https://www.jetbrains.com/es-es/pycharm/)
+
 * [Fòrum de la comunitat de PyCharm🔗](https://intellij-support.jetbrains.com/hc/es-es/community/topics/200379535-PyCharm)
+
 * [GitHub de PyCharm Community Edition🔗](https://github.com/JetBrains/intellij-community/tree/master/python)
