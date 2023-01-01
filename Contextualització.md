@@ -13,22 +13,6 @@ El seu codi font forma part de la plataforma IntelliJ i es pot [trobar a GitHub]
 
 * **PyCharm Professional Edition**: L'edició professional de PyCharm compta amb un suport incorporat per a múltiples tecnologies amb l'objectiu de fer més productiu al programador dins de diversos fluxos de treball de Python. A més, inclou suport per a marcs web de Python, ciència de dades, desenvolupament remot i perfiladors de Python (entre altres). Com a conseqüència, aquest és un producte comercial i requereix una subscripció per poder utilitzar-lo després del període de prova gratuït de 30 dies que s'ofereix.
 
-La taula que es mostra a continuació presenta les eines i les funcionalitats disponibles en cadascuna de les edicions de PyCharm:
-
-|  | ![PyCharmProfessionalEdition_Icon](https://user-images.githubusercontent.com/76744462/210135179-eb6d74a3-db6b-46d6-b97a-e5e1c7d6b823.png) **PyCharm Professional Edition** | ![PyCharmCommunitiEdition_Icon](https://user-images.githubusercontent.com/76744462/210135210-5fc9d5fd-b13e-4acc-927c-90f23e369016.png) **PyCharm Community Edition** |
-| - | - | - |
-| Editor de Python intel·ligent | :white_check_mark: | :white_check_mark: |
-| Depurador gràfic i executor de proves | :white_check_mark: | :white_check_mark: |
-| Navegació i refactorització | :white_check_mark: | :white_check_mark: |
-| Inspeccions de codi | :white_check_mark: | :white_check_mark: |
-| Compatibilitat amb VCS | :white_check_mark: | :white_check_mark: |
-| Eines científiques | :white_check_mark: | :x: |
-| Desenvolupament web | :white_check_mark: | :x: |
-| Marcs de treball web Python | :white_check_mark: | :x: |
-| Perfilador Python | :white_check_mark: | :x: |
-| Capacitats per a desenvolupament remot | :white_check_mark: | :x: |
-| Suport per a bases de dades i SQL | :white_check_mark: | :x: |
-
 
 # Característiques
 
