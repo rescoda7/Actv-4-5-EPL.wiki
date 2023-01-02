@@ -25,11 +25,11 @@ La taula que es mostra a continuació presenta les eines i les funcionalitats di
 Per obtenir més informació sobre les funcionalitats que s'ofereixen, podeu visitar [aquest enllaç](https://www.jetbrains.com/es-es/pycharm/features/).
 
 
-# Licències
+# Cost per als usuaris
 
-## **PyCharm Professional Edition**
+La versió comunitària de PyCharm (PyCharm Community Edition) és de codi obert i completament **gratuïta**, per tant, no suposarà un cost monetari per als usuaris.
 
-Aquesta edició de PyCharm està distribuïda sota una llicència **propietària**. Consegüentment, requereix una subscripció per poder fer-ne ús després del període de prova gratuït de 30 dies que s'ofereix.
+Pel que fa la seva versió professional (PyCharm Professional Edition), està distribuït sota una llicència propietària i, per consegüent, requereix una subscripció per poder fer-ne ús després del període de prova gratuït de 30 dies que ofereix.
 
 La taula que es mostra a continuació presenta les diferents opcions de subscripció que brinda la commpanyia, juntament amb el seu preu corresponent:
 
@@ -43,9 +43,16 @@ La taula que es mostra a continuació presenta les diferents opcions de subscrip
 
 * La factura anual de la subscripció per a **ús particular** que es mostra en la taula anterior, tan sols fa referència al primer any. Si es decidís aumentar el contracte del servei per segon any consecutiu, la factura anual es veuria reduïda a 79€ (95,59€ amb IVA) per usuari. A més, si es decidís aumentar el contracte novament, la factura anual es reduiria a 59€ (71,39€ amb IVA) per usuari. Del tercer any en endavant, el preu anual de la subscripció per a ús particular seria el mateix que aquest últim.
 
-Per poder sol·licitar qualsevol subscripció o obtenir-ne més informació, podeu visitar [aquest ellnaç](https://www.jetbrains.com/es-es/pycharm/buy/#commercial).
+Aquesta edició de PyCharm està distribuïda sota una llicència **propietària**. Consegüentment, requereix una subscripció per poder fer-ne ús després del període de prova gratuït de 30 dies que s'ofereix.
+
+
+# Licències
 
 ## **PyCharm Professional Edition**
+
+Per poder sol·licitar qualsevol subscripció o obtenir-ne més informació, podeu visitar [aquest ellnaç](https://www.jetbrains.com/es-es/pycharm/buy/#commercial).
+
+## **PyCharm Community Edition**
 
 Aquesta edició de PyCharm està distribuïda sota una llicència **Apache (versió 2.0)**, amb el codi font complet [disponible a Github](https://github.com/JetBrains/intellij-community/tree/master/python).
 
