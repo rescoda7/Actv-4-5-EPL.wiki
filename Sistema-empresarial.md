@@ -75,7 +75,7 @@ El model de negoci que s'utilitza en el cas de PyCharm és l'anomenat **Freemium
 
 Freemium és la combinació dels termes "free" (lliure o gratis) i "prèmium" (que dóna la idea de ser alguna cosa de millor qualitat o més exclusiva). A la pràctica, es tracta d'un model de negoci que ofereix un servei i/o un producte gratuït que, per ser dotat d'algunes funcionalitats addicionals i més avançades, passa a ser de pagament. En aquest model, la font d'ingressos prové de la venta de la versió prèmium o de pagament.
 
-En el cas de PyCharm, la versió lliure i gratuïta és l'edició PyCharm Community Edition, un dels principals objectius de la qual és el de promocionar l'edició privativa i de pagament (PyCharm Professional Edition).
+En el cas de PyCharm, la versió lliure i gratuïta és l'edició PyCharm Community Edition, un dels principals objectius de la qual és promocionar l'edició privativa i de pagament (PyCharm Professional Edition).
 
 A continuació, es mostren algunes de les principals característiques que té aquest model de negoci:
 
