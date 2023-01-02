@@ -51,11 +51,15 @@ Per poder sol·licitar qualsevol subscripció o obtenir-ne més informació, pod
 
 ## **PyCharm Professional Edition**
 
-Aquesta edició de PyCharm està distribuïda sota una llicència **propietària**. Consegüentment, requereix una subscripció per poder fer-ne ús després del període de prova gratuït de 30 dies que s'ofereix.
+El codi font de PyCharm Professional EditionAquesta és propietari. Consegüentment, aquesta edició de PyCharm està distribuïda sota una **llicència de reserva perpètua**. Aquesta llicència permetrà utilitzar una versió específica de programari sense necessitat de comptar amb una subscripció activa a aquest. També inclou totes les actualitzacions de resolució derrors. En particular, a la versió X.Y.Z, s'inclouen totes les publicacions de Z.
+
+Al comprar una subscripció anual, es rebrà immediatament una llicència de reserva perpètua de la mateixa versió disponible en aquell moment.
+
+Si es decidís pagar mensualment, quan s'hagi pagat durant 12 mesos consecutius, es rebrà aquesta llicència de reserva perpètua, la qual proporcionarà accés a la versió exacta del producte que hi havia disponible al començar aquest període de subscripció. S'obtindran llicències de reserva perpètues de cada versió que s'hagi pagat durant 12 mesos consecutius.
 
 ## **PyCharm Community Edition**
 
-Aquesta edició de PyCharm està distribuïda sota una llicència **Apache (versió 2.0)**, amb el codi font complet [disponible a GitHub](https://github.com/JetBrains/intellij-community/tree/master/python).
+Aquesta edició de PyCharm està distribuïda sota una **llicència Apache (versió 2.0)**, amb el codi font complet [disponible a GitHub](https://github.com/JetBrains/intellij-community/tree/master/python).
 
 La llicència d'Apache és un acord de llicència de programari de codi obert i gratuït (FOSS) d'Apache Software Foundation (ASF). L'acord estipula els termes d'ús, reproducció, modificació i distribució de qualsevol software que es publiqui sota la llicència d'Apache.
 
