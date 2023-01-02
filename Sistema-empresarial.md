@@ -52,7 +52,7 @@ Per poder finançar PyCharm Community Edition, la companyia utilitza el **finan�
 
 El finançament intern és aquell generat per la pròpia empresa, beneficis obtinguts i no repartits, o el que aporten els seus socis. En definitiva, és capital que forma part del patrimoni net de la companyia i que es genera a través dels beneficis, la modificació del capital, les amortitzacions i les provisions.
 
-Dins del finançament propi o intern, es poden diferenciar dues modalitats: autofinançament de manteniment i autofinançament d'enriquiment o d'ampliació. A dia d'avui, la modalitat que s'ajusta més a la companyia és la segona.
+Dins del finançament propi o intern, es poden diferenciar dues modalitats: autofinançament de manteniment i autofinançament d'enriquiment o d'ampliació. A dia d'avui, la modalitat que més s'ajusta a la companyia és la segona.
 
 El principal objectiu de l'**autofinançament d'enriquiment o d'ampliació** és utilitzar el capital resultant dels beneficis retinguts per emprendre noves inversions i permetre que l'empresa creixi. En definitiva, són els beneficis que no es reparteixen entre els socis de l'empresa i que queden al capital social de la companyia formant les reserves que es poden destinar a fer noves inversions.
 
