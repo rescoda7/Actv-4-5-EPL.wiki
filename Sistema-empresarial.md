@@ -4,7 +4,7 @@
 
 El seu principal objectiu és **optimitzar el desenvolupament a Python** i generar un entorn on s'integrin tots els elements necessaris per construir des d'aplicacions senzilles fins a projectes de gran envergadura.
 
-Com aquesta multiplataforma està disponible ens dues versions (comunitària i professional), els serveis que ofereix variaran en funció de l'edició que s'estigui utilitzant.
+Com aquesta multiplataforma està disponible en dues versions (comunitària i professional), els serveis que ofereix variaran en funció de l'edició que s'estigui utilitzant.
 
 La taula que es mostra a continuació presenta les eines i les funcionalitats disponibles en cadascuna de les edicions de PyCharm:
 
@@ -29,9 +29,9 @@ Per obtenir més informació sobre les funcionalitats que s'ofereixen, podeu vis
 
 La versió comunitària de PyCharm (PyCharm Community Edition) és de codi obert i completament **gratuïta**, per tant, no suposarà un cost monetari per als usuaris.
 
-Pel que fa la seva versió professional (PyCharm Professional Edition), està distribuït sota una llicència propietària i, per consegüent, requereix una subscripció per poder fer-ne ús després del període de prova gratuït de 30 dies que ofereix.
+Pel que fa a la seva versió professional (PyCharm Professional Edition), està distribuït sota una llicència propietària i, per consegüent, requereix una subscripció per poder fer-ne ús després del període de prova gratuït de 30 dies que ofereix.
 
-La taula que es mostra a continuació presenta les diferents opcions de subscripció que brinda la commpanyia, juntament amb el seu preu corresponent:
+La taula que es mostra a continuació presenta les diferents opcions de subscripció que brinda la companyia, juntament amb el seu preu corresponent:
 
 |  | Facturació anual | Facturació mensual |
 | - | - | - |
@@ -39,9 +39,9 @@ La taula que es mostra a continuació presenta les diferents opcions de subscrip
 | **Per a ús particular** | 99€ (119,79€ amb IVA) | 9,90€ (11,98€ amb IVA) |
 
 **Notes**:
-* La factura anual de la subscripció per a **organitzacions** que es mostra en la taula anterior, tan sols fa referència al primer any. Si es decidís aumentar el contracte del servei per segon any consecutiu, la factura anual es veuria reduïda a 199€ (240,79€ amb IVA) per usuari. A més, si es decidís aumentar el contracte novament, la factura anual es reduiria a 149€ (180,29€ amb IVA) per usuari. Del tercer any en endavant, el preu anual de la subscripció per a organitzacions seria el mateix que aquest últim.
+* La factura anual de la subscripció per a **organitzacions** que es mostra en la taula anterior, tan sols fa referència al primer any. Si es decidís augmentar el contracte del servei per segon any consecutiu, la factura anual es veuria reduïda a 199€ (240,79€ amb IVA) per usuari. A més, si es decidís augmentar el contracte novament, la factura anual es reduiria a 149€ (180,29€ amb IVA) per usuari. Del tercer any en endavant, el preu anual de la subscripció per a organitzacions seria el mateix que aquest últim.
 
-* La factura anual de la subscripció per a **ús particular** que es mostra en la taula anterior, tan sols fa referència al primer any. Si es decidís aumentar el contracte del servei per segon any consecutiu, la factura anual es veuria reduïda a 79€ (95,59€ amb IVA) per usuari. A més, si es decidís aumentar el contracte novament, la factura anual es reduiria a 59€ (71,39€ amb IVA) per usuari. Del tercer any en endavant, el preu anual de la subscripció per a ús particular seria el mateix que aquest últim.
+* La factura anual de la subscripció per a **ús particular** que es mostra en la taula anterior, tan sols fa referència al primer any. Si es decidís augmentar el contracte del servei per segon any consecutiu, la factura anual es veuria reduïda a 79€ (95,59€ amb IVA) per usuari. A més, si es decidís augmentar el contracte novament, la factura anual es reduiria a 59€ (71,39€ amb IVA) per usuari. Del tercer any en endavant, el preu anual de la subscripció per a ús particular seria el mateix que aquest últim.
 
 Per poder sol·licitar qualsevol subscripció o obtenir-ne més informació, podeu visitar [aquest enllaç](https://www.jetbrains.com/es-es/pycharm/buy/#commercial).
 
@@ -50,13 +50,13 @@ Per poder sol·licitar qualsevol subscripció o obtenir-ne més informació, pod
 
 Per poder finançar PyCharm Community Edition, la companyia utilitza el **finançament intern**. 
 
-El finançament intern és aquell generat per la pròpia empresa, beneficis obtinguts i no repartits, o el que aporten els seus socis. En definitiva, és capital que forma part del patrimoni net de la companyia i que es genera a través dels beneficis, la modificació del capital, les amortitzacions i les provisions.
+El finançament intern és aquell generat per la mateixa empresa, beneficis aconseguits i no repartits, o el que aporten els seus socis. En definitiva, és capital que forma part del patrimoni net de la companyia i que es genera a través dels beneficis, la modificació del capital, les amortitzacions i les provisions.
 
-Dins del finançament propi o intern, es poden diferenciar dues modalitats: autofinançament de manteniment i autofinançament d'enriquiment o d'ampliació. A dia d'avui, la modalitat que més s'ajusta a la companyia és la segona.
+Dins del finançament propi o intern, es poden diferenciar dues modalitats: autofinançament de manteniment i autofinançament d'enriquiment o d'ampliació. Avui dia, la modalitat que més s'ajusta a la companyia és la segona.
 
 El principal objectiu de l'**autofinançament d'enriquiment o d'ampliació** és utilitzar el capital resultant dels beneficis retinguts per emprendre noves inversions i permetre que l'empresa creixi. En definitiva, són els beneficis que no es reparteixen entre els socis de l'empresa i que queden al capital social de la companyia formant les reserves que es poden destinar a fer noves inversions.
 
-A continuació, es mostren les principals **avantatges del finançament intern**:
+A continuació, es mostren els principals **avantatges del finançament intern**:
 
 * Una major independència dels bancs i de les fonts de finançament externes.
 
@@ -66,14 +66,14 @@ A continuació, es mostren les principals **avantatges del finançament intern**
 
 * Permeten una sòlida estructura del balanç.
 
-* És la font de finançament més barata a la que pot optar qualsevol empresa.
+* És la font de finançament més barata a la qual pot optar qualsevol empresa.
 
 
 # Model de negoci i font d'ingressos
 
 El model de negoci que s'utilitza en el cas de PyCharm és l'anomenat **Freemium**.
 
-Freemium és la combinació dels termes "free" (lliure o gratis) i "prèmium" (que dóna la idea de ser alguna cosa de millor qualitat o més exclusiva). A la pràctica, es tracta d'un model de negoci que ofereix un servei i/o un producte gratuït que, per ser dotat d'algunes funcionalitats addicionals i més avançades, passa a ser de pagament. En aquest model, la font d'ingressos prové de la venta de la versió prèmium o de pagament.
+Freemium és la combinació dels termes "free" (lliure o gratis) i "prèmium" (que dóna la idea de ser alguna cosa de millor qualitat o més exclusiva). A la pràctica, es tracta d'un model de negoci que ofereix un servei i/o un producte gratuït que, per ser dotat d'algunes funcionalitats addicionals i més avançades, passa a ser de pagament. En aquest model, la font d'ingressos prové de la venda de la versió prèmium o de pagament.
 
 En el cas de PyCharm, la versió lliure i gratuïta és l'edició PyCharm Community Edition, un dels principals objectius de la qual és promocionar l'edició privativa i de pagament (PyCharm Professional Edition).
 
