@@ -51,11 +51,11 @@ Per poder sol·licitar qualsevol subscripció o obtenir-ne més informació, pod
 
 ## **PyCharm Professional Edition**
 
-El codi font de PyCharm Professional EditionAquesta és propietari. Consegüentment, aquesta edició de PyCharm està distribuïda sota una **llicència de reserva perpètua**. Aquesta llicència permetrà utilitzar una versió específica de programari sense necessitat de comptar amb una subscripció activa a aquest. També inclou totes les actualitzacions de resolució derrors. En particular, a la versió X.Y.Z, s'inclouen totes les publicacions de Z.
+El codi font de PyCharm Professional EditionAquesta és propietari. Consegüentment, aquesta edició de PyCharm està distribuïda sota una **llicència de reserva perpètua**. Aquesta llicència permet utilitzar una versió específica de programari sense necessitat de comptar amb una subscripció activa a aquest. També inclou totes les actualitzacions de resolució d'errors. En particular, a la versió X.Y.Z, s'inclouen totes les publicacions de Z.
 
 Al comprar una subscripció anual, es rebrà immediatament una llicència de reserva perpètua de la mateixa versió disponible en aquell moment.
 
-Si es decidís pagar mensualment, quan s'hagi pagat durant 12 mesos consecutius, es rebrà aquesta llicència de reserva perpètua, la qual proporcionarà accés a la versió exacta del producte que hi havia disponible al començar aquest període de subscripció. S'obtindran llicències de reserva perpètues de cada versió que s'hagi pagat durant 12 mesos consecutius.
+Si es decideix pagar mensualment, quan s'hagi pagat durant 12 mesos consecutius, es rebrà aquesta llicència de reserva perpètua, la qual proporcionarà accés a la versió exacta del producte que hi havia disponible al començar aquest període de subscripció. S'obtindran llicències de reserva perpètues de cada versió que s'hagi pagat durant 12 mesos consecutius.
 
 ## **PyCharm Community Edition**
 
