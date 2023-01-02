@@ -43,7 +43,7 @@ La taula que es mostra a continuació presenta les diferents opcions de subscrip
 
 * La factura anual de la subscripció per a **ús particular** que es mostra en la taula anterior, tan sols fa referència al primer any. Si es decidís aumentar el contracte del servei per segon any consecutiu, la factura anual es veuria reduïda a 79€ (95,59€ amb IVA) per usuari. A més, si es decidís aumentar el contracte novament, la factura anual es reduiria a 59€ (71,39€ amb IVA) per usuari. Del tercer any en endavant, el preu anual de la subscripció per a ús particular seria el mateix que aquest últim.
 
-Per poder sol·licitar qualsevol subscripció o obtenir-ne més informació, podeu visitar [aquest ellnaç](https://www.jetbrains.com/es-es/pycharm/buy/#commercial).
+Per poder sol·licitar qualsevol subscripció o obtenir-ne més informació, podeu visitar [aquest enllaç](https://www.jetbrains.com/es-es/pycharm/buy/#commercial).
 
 
 
@@ -55,7 +55,7 @@ Aquesta edició de PyCharm està distribuïda sota una llicència **propietària
 
 ## **PyCharm Community Edition**
 
-Aquesta edició de PyCharm està distribuïda sota una llicència **Apache (versió 2.0)**, amb el codi font complet [disponible a Github](https://github.com/JetBrains/intellij-community/tree/master/python).
+Aquesta edició de PyCharm està distribuïda sota una llicència **Apache (versió 2.0)**, amb el codi font complet [disponible a GitHub](https://github.com/JetBrains/intellij-community/tree/master/python).
 
 La llicència d'Apache és un acord de llicència de programari de codi obert i gratuït (FOSS) d'Apache Software Foundation (ASF). L'acord estipula els termes d'ús, reproducció, modificació i distribució de qualsevol software que es publiqui sota la llicència d'Apache.
 
