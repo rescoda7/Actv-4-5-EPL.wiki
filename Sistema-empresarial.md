@@ -86,7 +86,7 @@ A continuació, es mostren algunes de les principals característiques que té a
 * Ofereix visibilitat davant de nous nínxols de mercat. La part gratuïta atraurà mirades i, per tant, augmentaran les possibilitats que més persones vulguin disposar del paquet complet i el comprin.
 
 
-# Licències
+# Llicències
 
 ## **PyCharm Professional Edition**
 
