@@ -58,15 +58,19 @@ El principal objectiu de l'**autofinançament d'enriquiment o d'ampliació** és
 
 A continuació, es mostren les principals **avantatges del finançament intern**:
 
-* Una major independència dels bancs i fonts de finançament externes.
+* Una major independència dels bancs i de les fonts de finançament externes.
 
 * Certa tranquil·litat a l'àrea de tresoreria de la companyia.
 
-* Utilitzar el capital disponible per al finançament intern no comporta el pagament d'interès ni la presentació d'avals, garanties o termini de devolució.
+* Utilitzar el capital disponible per al finançament intern no comporta el pagament d'interès ni la presentació d'avals, garanties o terminis de devolució.
 
 * Permeten una sòlida estructura del balanç.
 
 * És la font de finançament més barata a la que pot optar qualsevol empresa.
+
+
+# Model de negoci i font d'ingressos
+
 
 
 # Licències
