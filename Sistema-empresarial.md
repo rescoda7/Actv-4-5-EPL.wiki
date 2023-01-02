@@ -46,12 +46,22 @@ La taula que es mostra a continuació presenta les diferents opcions de subscrip
 Per poder sol·licitar qualsevol subscripció o obtenir-ne més informació, podeu visitar [aquest enllaç](https://www.jetbrains.com/es-es/pycharm/buy/#commercial).
 
 
+# Mètode de finançament
+
+Per poder finançar PyCharm Community Edition, la companyia utilitza el **finançament intern**. 
+
+El finançament intern és aquell generat per la pròpia empresa, beneficis obtinguts i no repartits, o el que aporten els seus socis. En definitiva, és capital que forma part del patrimoni net de la companyia i que es genera a través dels beneficis, la modificació del capital, les amortitzacions i les provisions.
+
+Dins del finançament propi o intern, es poden diferenciar dues modalitats: autofinançament de manteniment i autofinançament d'enriquiment o d'ampliació. A dia d'avui, la modalitat que s'ajusta més a la companyia és la segona.
+
+El principal objectiu de l'**autofinançament d'enriquiment o d'ampliació** és utilitzar el capital resultant dels beneficis retinguts per emprendre noves inversions i permetre que l'empresa creixi. En definitiva, són els beneficis que no es reparteixen entre els socis de l'empresa i que queden al capital social de la companyia formant les reserves que es poden destinar a fer noves inversions.
+
 
 # Licències
 
 ## **PyCharm Professional Edition**
 
-El codi font de PyCharm Professional EditionAquesta és propietari. Consegüentment, aquesta edició de PyCharm està distribuïda sota una **llicència de reserva perpètua**. Aquesta llicència permet utilitzar una versió específica de programari sense necessitat de comptar amb una subscripció activa a aquest. També inclou totes les actualitzacions de resolució d'errors. En particular, a la versió X.Y.Z, s'inclouen totes les publicacions de Z.
+El codi font de PyCharm Professional Edition és propietari. Consegüentment, aquesta edició de PyCharm està distribuïda sota una **llicència de reserva perpètua**. Aquesta llicència permet utilitzar una versió específica de programari sense necessitat de comptar amb una subscripció activa a aquest. També inclou totes les actualitzacions de resolució d'errors. En particular, a la versió X.Y.Z, s'inclouen totes les publicacions de Z.
 
 Al comprar una subscripció anual, es rebrà immediatament una llicència de reserva perpètua de la mateixa versió disponible en aquell moment.
 
@@ -59,7 +69,7 @@ Si es decideix pagar mensualment, quan s'hagi pagat durant 12 mesos consecutius,
 
 ## **PyCharm Community Edition**
 
-Aquesta edició de PyCharm està distribuïda sota una **llicència Apache (versió 2.0)**, amb el codi font complet [disponible a GitHub](https://github.com/JetBrains/intellij-community/tree/master/python).
+Aquesta edició de PyCharm està distribuïda sota una **llicència Apache License 2.0**, amb el codi font complet [disponible a GitHub](https://github.com/JetBrains/intellij-community/tree/master/python).
 
 La llicència d'Apache és un acord de llicència de programari de codi obert i gratuït (FOSS) d'Apache Software Foundation (ASF). L'acord estipula els termes d'ús, reproducció, modificació i distribució de qualsevol software que es publiqui sota la llicència d'Apache.
 
