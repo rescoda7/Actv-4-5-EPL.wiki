@@ -29,7 +29,7 @@ Per obtenir més informació sobre les funcionalitats que s'ofereixen, podeu vis
 
 La versió comunitària de PyCharm (PyCharm Community Edition) és de codi obert i completament **gratuïta**, per tant, no suposarà un cost monetari per als usuaris.
 
-Pel que fa a la seva versió professional (PyCharm Professional Edition), està distribuït sota una llicència propietària i, per consegüent, requereix una subscripció per poder fer-ne ús després del període de prova gratuït de 30 dies que ofereix.
+Pel que fa a la seva versió professional (PyCharm Professional Edition), està distribuïda sota una llicència propietària i, per consegüent, requereix una subscripció per poder fer-ne ús després del període de prova gratuït de 30 dies que ofereix.
 
 La taula que es mostra a continuació presenta les diferents opcions de subscripció que brinda la companyia, juntament amb el seu preu corresponent:
 
