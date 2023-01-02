@@ -1,4 +1,4 @@
-# Productes o serveis oferits
+# Productes i serveis oferits
 
 **PyCharm** és un entorn integrat de desenvolupament (IDE) utilitzat en programació informàtica i destinat a la creació de software a partir del llenguatge de programació Python, el qual disposa d'un conjunt d'eines i de funcionalitats que facilitaran la seva utilització i, consegüentment, la creació de programari.
 
