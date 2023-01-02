@@ -56,6 +56,18 @@ Dins del finançament propi o intern, es poden diferenciar dues modalitats: auto
 
 El principal objectiu de l'**autofinançament d'enriquiment o d'ampliació** és utilitzar el capital resultant dels beneficis retinguts per emprendre noves inversions i permetre que l'empresa creixi. En definitiva, són els beneficis que no es reparteixen entre els socis de l'empresa i que queden al capital social de la companyia formant les reserves que es poden destinar a fer noves inversions.
 
+A continuació, es mostren les principals **avantatges del finançament intern**:
+
+* Una major independència dels bancs i fonts de finançament externes.
+
+* Certa tranquil·litat a l'àrea de tresoreria de la companyia.
+
+* Utilitzar el capital disponible per al finançament intern no comporta el pagament d'interès ni la presentació d'avals, garanties o termini de devolució.
+
+* Permeten una sòlida estructura del balanç.
+
+* És la font de finançament més barata a la que pot optar qualsevol empresa.
+
 
 # Licències
 
@@ -73,7 +85,7 @@ Aquesta edició de PyCharm està distribuïda sota una **llicència Apache Licen
 
 La llicència d'Apache és un acord de llicència de programari de codi obert i gratuït (FOSS) d'Apache Software Foundation (ASF). L'acord estipula els termes d'ús, reproducció, modificació i distribució de qualsevol software que es publiqui sota la llicència d'Apache.
 
-A continuació es mostren algunes de les especificacions principals de l'Apache License 2.0:
+A continuació, es mostren algunes de les especificacions principals de l'Apache License 2.0:
 
 * El software es pot utilitzar, reproduir, modificar, distribuir o vendre lliurement.
 
