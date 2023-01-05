@@ -23,7 +23,7 @@ YouTrack també inclou vies de comunicació, com ara correus electrònics, centr
 
 * Està escrit en JavaScript i Kotlin i inclou una base de dades [Xodus](https://github.com/JetBrains/xodus) per llegir i emmagatzemar dades.
 
-* Utilitza un sistema operatiu que pot ésser executat en diverses plataformes (multiplataforma).
+* És un aplicatiu multiplataforma i pot ésser executat en diverses sistemes operatius com Windows, Linux o Mac OS X.
 
 * Està basat en una llicència propietària, gratuïta per 10 usuaris i per projectes de codi obert.
 
@@ -32,3 +32,20 @@ Per fer-se amb els seus serveis o obtenir més informació sobre aquesta eina, p
 
 # Eines de control de versions
 
+L'eina de control de versions que utilitzen els desenvolupadors de PyCharm i, en general, de la resta de productes i serveis oferits per companyia, és **Git**.
+
+Git és un software de control de versions dissenyat per Linus Torvalds, pensant en l'eficiència, la fiabilitat i la compatibilitat del manteniment de versions d'aplicacions quan aquestes tenen un gran nombre d'arxius de codi font.
+
+El seu propòsit és portar registre dels canvis en fitxers d'ordinador incloent coordinar el treball que diverses persones realitzen sobre fitxers compartits en un repositori de codi.
+
+## Informació addicional
+
+* La versió inicial d'aquest software es va llançar el 7 d'abril de 2005.
+
+* La última versió estable és la 2.35.1, llançada el 29 de gener de 2022.
+
+* Està programat en C, Perl, TcI, Python i C++.
+
+* És un aplicatiu multiplataforma i pot ésser executat en diverses sistemes operatius com Windows, Linux o Mac OS X.
+
+* Està distribuït sota una llicènccia GNU GPL (versió 2).
