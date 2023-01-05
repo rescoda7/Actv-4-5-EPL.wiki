@@ -36,16 +36,18 @@ L'eina de control de versions que utilitzen els desenvolupadors de PyCharm i, en
 
 Git és un software de control de versions dissenyat per Linus Torvalds, pensant en l'eficiència, la fiabilitat i la compatibilitat del manteniment de versions d'aplicacions quan aquestes tenen un gran nombre d'arxius de codi font.
 
-El seu propòsit és portar registre dels canvis en fitxers d'ordinador incloent coordinar el treball que diverses persones realitzen sobre fitxers compartits en un repositori de codi.
+El seu propòsit és portar el registre dels canvis en fitxers d'ordinador, incloent LA COORDINACIÓel treball que diverses persones realitzen sobre fitxers compartits en un repositori de codi.
 
 ## Informació addicional
 
 * La versió inicial d'aquest software es va llançar el 7 d'abril de 2005.
 
-* La última versió estable és la 2.35.1, llançada el 29 de gener de 2022.
+* La última versió estable és la 2.39.0, llançada el 12 de desembre de 2022.
 
 * Està programat en C, Perl, TcI, Python i C++.
 
 * És un aplicatiu multiplataforma i pot ésser executat en diverses sistemes operatius com Windows, Linux o Mac OS X.
 
 * Està distribuït sota una llicènccia GNU GPL (versió 2).
+
+Per obtenir més informació sobre aquesta eina, podeu visitar la seva pàgina ofocial en [aquest enllaç](https://git-scm.com/).
