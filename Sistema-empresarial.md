@@ -88,6 +88,8 @@ A continuació, es mostren algunes de les principals característiques que té a
 
 # Llicències
 
+Existeixen dos tipus de llicència diferents, un per cadascuna de les edicions en què està disponible PyCharm.
+
 ## **PyCharm Professional Edition**
 
 El codi font de PyCharm Professional Edition és propietari. Consegüentment, aquesta edició de PyCharm està distribuïda sota una **llicència de reserva perpètua**. Aquesta llicència permet utilitzar una versió específica de programari sense necessitat de comptar amb una subscripció activa a aquest. També inclou totes les actualitzacions de resolució d'errors. En particular, a la versió X.Y.Z, s'inclouen totes les publicacions de Z.
