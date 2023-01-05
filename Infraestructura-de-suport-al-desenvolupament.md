@@ -11,7 +11,7 @@ L'eina principal de comunicació, documentació i seguiment d'errors que utilitz
 
 YouTrack és una eina pròpia de JetBrains que té l'objectiu de planificar projectes, definir tasques, crear esprints i fluxos de treball, fer seguiment i crear informes de l'activitat.
 
-És una eina flexible que es pot adaptar a les necessitats de cadascú, amb vistes personalitzades de les diferents tasques que faciliten el treball productiu. A més, disposa de panels *agile* que permeten integrar processos Scrum, Kanban i mixtos. També es poden generar panels amb múltiples projectes, treballs, dates límit o qualsevol altre camp que a l'equip de desenvolupament li pugui semblar interessant per aconseguir més eficiència.
+És un software molt flexible que es pot adaptar a les necessitats de cadascú, amb vistes personalitzades de les diferents tasques que faciliten el treball productiu. A més, disposa de panels *agile* que permeten integrar processos Scrum, Kanban i mixtos. També es poden generar panels amb múltiples projectes, treballs, dates límit o qualsevol altre camp que a l'equip de desenvolupament li pugui semblar interessant per aconseguir més eficiència.
 
 YouTrack també inclou vies de comunicació, com ara correus electrònics, centre de notificacions de la pròpia aplicació o Slack.
 
