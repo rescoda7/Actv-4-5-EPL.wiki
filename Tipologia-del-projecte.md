@@ -20,6 +20,6 @@ Aquest model treballa amb unes eines de suport molt actives, com llistes de corr
 
 Existeixen dues maneres de contribuir amb el projecte:
 
-* Mitjançant la notificació d'errors o bugs que es puguin trobar en el producte o servei.
+* Mitjançant la **notificació d'errors o *bugs*** que es puguin trobar en el producte o servei.
 
-* A través d'aportacions o canvis en el codi per a la seva millora.
+* A través d'**aportacions o canvis en el codi** per a la seva millora.
