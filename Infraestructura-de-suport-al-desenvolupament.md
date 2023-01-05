@@ -5,19 +5,18 @@ El projecte de PyCharm està disponible a la plataforma de GitHub, concretament,
 Podeu accedir-hi a través d'[aquest enllaç](https://github.com/JetBrains/intellij-community/tree/master/python).
 
 
-# Mecanismes de comunicació
+# Eina de comunicació, documentació i seguiment d'errors
 
+L'eina principal de comunicació, documentació i seguiment d'errors que utilitzen els desenvolupadors, no només de PyCharm sinó de la resta de productes i serveis que brinda la companyia JetBrains, és **YouTrack**.
 
+YouTrack és una eina pròpia de JetBrains que té l'objectiu de planificar projectes, definir tasques, crear esprints i fluxos de treball, fer seguiment i crear informes de l'activitat.
 
+És una eina flexible que es pot adaptar a les necessitats de cadascú, amb vistes personalitzades de les diferents tasques que faciliten el treball productiu. A més, disposa de panels *agile* que permeten integrar processos Scrum, Kanban i mixtos. També es poden generar panels amb múltiples projectes, treballs, dates límit o qualsevol altre camp que a l'equip de desenvolupament li pugui semblar interessant per aconseguir més eficiència.
 
-# Eines de documentació
+YouTrack també inclou vies de comunicació, com ara correus electrònics, centre de notificacions de la pròpia aplicació o Slack.
 
-
+La seva versió inicial es va llançar el 29 d'octubre de 2009 i 
 
 
 # Eines de control de versions
 
-
-
-
-# Eines de seguiment d'errors
