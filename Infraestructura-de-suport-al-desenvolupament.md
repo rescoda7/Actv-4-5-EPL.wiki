@@ -19,11 +19,11 @@ YouTrack també inclou vies de comunicació, com ara correus electrònics, centr
 
 * La versió inicial d'aquest software es va llançar el 29 d'octubre de 2009.
 
-* La versió en la que es troba en l'actualitat és la 2021.4 i es va llançar el 12 de gener de 2022.
+* La versió en la qual es troba en l'actualitat és la 2021.4 i es va llançar el 12 de gener de 2022.
 
 * Està escrit en JavaScript i Kotlin i inclou una base de dades [Xodus](https://github.com/JetBrains/xodus) per llegir i emmagatzemar dades.
 
-* És un aplicatiu multiplataforma i pot ésser executat en diverses sistemes operatius com Windows, Linux o Mac OS X.
+* És un aplicatiu multiplataforma i pot ésser executat en diversos sistemes operatius com Windows, Linux o Mac OS X.
 
 * Està basat en una llicència propietària, gratuïta per 10 usuaris i per projectes de codi obert.
 
@@ -36,18 +36,18 @@ L'eina de control de versions que utilitzen els desenvolupadors de PyCharm i, en
 
 Git és un software de control de versions dissenyat per Linus Torvalds, pensant en l'eficiència, la fiabilitat i la compatibilitat del manteniment de versions d'aplicacions quan aquestes tenen un gran nombre d'arxius de codi font.
 
-El seu propòsit és portar el registre dels canvis en fitxers d'ordinador, incloent LA COORDINACIÓel treball que diverses persones realitzen sobre fitxers compartits en un repositori de codi.
+El seu propòsit és portar el registre dels canvis en fitxers d'ordinador, incloent la coordinació del treball que diverses persones realitzen sobre fitxers compartits en un repositori de codi.
 
 ## Informació addicional
 
 * La versió inicial d'aquest software es va llançar el 7 d'abril de 2005.
 
-* La última versió estable és la 2.39.0, llançada el 12 de desembre de 2022.
+* La seva última versió estable és la 2.39.0, llançada el 12 de desembre de 2022.
 
 * Està programat en C, Perl, TcI, Python i C++.
 
-* És un aplicatiu multiplataforma i pot ésser executat en diverses sistemes operatius com Windows, Linux o Mac OS X.
+* És un aplicatiu multiplataforma i pot ésser executat en diversos sistemes operatius com Windows, Linux o Mac OS X.
 
-* Està distribuït sota una llicènccia GNU GPL (versió 2).
+* Està distribuït sota una llicència GNU GPL (versió 2).
 
-Per obtenir més informació sobre aquesta eina, podeu visitar la seva pàgina ofocial en [aquest enllaç](https://git-scm.com/).
+Per obtenir més informació sobre aquesta eina, podeu visitar la seva pàgina oficial en [aquest enllaç](https://git-scm.com/).
