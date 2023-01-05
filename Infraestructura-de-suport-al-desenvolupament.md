@@ -19,15 +19,15 @@ YouTrack també inclou vies de comunicació, com ara correus electrònics, centr
 
 * La versió inicial d'aquest software es va llançar el 29 d'octubre de 2009.
 
-* La versió en la que es troba en l'actualitat és la 2021.4 i es va llançadr el 12 de gener de 2022.
+* La versió en la que es troba en l'actualitat és la 2021.4 i es va llançar el 12 de gener de 2022.
 
-* Està escrit en JavaScript i Kotlin i inclou una base de dades [Xodus](https://github.com/JetBrains/xodus) per llegir-les i emmagatzemar-les.
+* Està escrit en JavaScript i Kotlin i inclou una base de dades [Xodus](https://github.com/JetBrains/xodus) per llegir i emmagatzemar dades.
 
 * Utilitza un sistema operatiu que pot ésser executat en diverses plataformes (multiplataforma).
 
 * Està basat en una llicència propietària, gratuïta per 10 usuaris i per projectes de codi obert.
 
-Per fer-se amb els seus serveis o obtenir més informació sobre aquesta eina, podeu visitar la seva pàgina oficial en aquest [enllaç](https://www.jetbrains.com/youtrack/).
+Per fer-se amb els seus serveis o obtenir més informació sobre aquesta eina, podeu visitar la seva pàgina oficial en [aquest enllaç](https://www.jetbrains.com/youtrack/).
 
 
 # Eines de control de versions
