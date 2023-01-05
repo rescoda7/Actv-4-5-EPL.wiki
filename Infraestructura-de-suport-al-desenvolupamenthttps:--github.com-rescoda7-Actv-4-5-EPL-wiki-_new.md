@@ -32,7 +32,7 @@ Per fer-se amb els seus serveis o obtenir més informació sobre aquesta eina, p
 
 # Eines de control de versions
 
-L'eina de control de versions que utilitzen els desenvolupadors de PyCharm i, en general, de la resta de productes i serveis oferits per companyia, és **Git**.
+L'eina de control de versions que utilitzen els desenvolupadors de PyCharm i, en general, de la resta de productes i serveis oferits per la companyia, és **Git**.
 
 Git és un software de control de versions dissenyat per Linus Torvalds, pensant en l'eficiència, la fiabilitat i la compatibilitat del manteniment de versions d'aplicacions quan aquestes tenen un gran nombre d'arxius de codi font.
 
