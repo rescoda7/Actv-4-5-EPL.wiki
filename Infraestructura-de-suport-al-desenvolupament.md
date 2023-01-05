@@ -15,7 +15,9 @@ YouTrack és una eina pròpia de JetBrains que té l'objectiu de planificar proj
 
 YouTrack també inclou vies de comunicació, com ara correus electrònics, centre de notificacions de la pròpia aplicació o Slack.
 
-La seva versió inicial es va llançar el 29 d'octubre de 2009 i 
+## Informació addicional
+
+* La versió inicial d'aquest software es va llançar el 29 d'octubre de 2009 i la versió en la que es troba en l'actualitat és la 2021.4 (llançada el 12 de gener de 2022). Està escrit en JavaScript i Kotlin i inclou una base de dades Xodus per llegir i emmagatzemar dades.
 
 
 # Eines de control de versions
