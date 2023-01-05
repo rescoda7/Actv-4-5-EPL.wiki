@@ -16,5 +16,10 @@ Pel que fa la resolució de conflictes, si s'escau, una comitè directiu de memb
 Aquest model treballa amb unes eines de suport molt actives, com llistes de correus, fòrums, rastrejadors d'errors, etc.
 
 
-# Organització, presa de decisions i política de contribucions
+# Política de contribucions
 
+Existeixen dues maneres de contribuir amb el projecte:
+
+* Mitjançant la notificació d'errors o bugs que es puguin trobar en el producte o servei.
+
+* A través d'aportacions o canvis en el codi per a la seva millora.
