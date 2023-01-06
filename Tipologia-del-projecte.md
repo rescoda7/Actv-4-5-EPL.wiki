@@ -35,3 +35,13 @@ Abans de notificar un problema, és recomanable revisar els que ja conté la pla
 
 ## Aportacions i modificacions de codi
 
+En cas que es vulgui millorar el codi ja, sigui fent aportacions o modificacions del mateix, pot fer-se mitjançant la utilització de “patches”.
+
+Un fitxer *.patch* és un fitxer de text pla que conté el codi font d’un “parche”, juntament amb les metadades per controlar-lo. A més, existeixen regles estrictes perquè aquest pugui ser integrat de manera exitosa.
+
+Per presentar la millora del codi, es pot crear una nova “issue” i adjuntar-li el “patch” corresponent o bé adjuntar-lo en una “issue” que ja hagi estat creada per una altra persona. Abans de lliurar el “patch”, s’ha de garantir que segueixi les directrius de codificació de la companyia.
+
+Alternativament, es pot fer un "fork" del repositori “intellij-community” (que conté el directori “python” on es pot trobar el codi font de PyCharm Community Edition), realitzar els canvis corresponents i presentar una "pull request". Un desenvolupador del projecte la revisarà i si compleix els criteris de qualitat i s'adapta de manera correcta a la resta del codi, es notificarà l'acceptació del "patch".
+
+Els desenvolupadors amb un llarg historial d'enviament de “patches” d'alta qualitat poden obtenir drets per realitzar “commits” i millorar el codi de manera directa.
+Per obtenir informació sobre com crear i aplicar els “patches”, podeu visitar [aquest enllaç]( https://www.jetbrains.com/help/idea/using-patches.html).
