@@ -45,3 +45,49 @@ Alternativament, es pot fer un "fork" del repositori “intellij-community” (q
 
 Els desenvolupadors amb un llarg historial d'enviament de “patches” d'alta qualitat poden obtenir drets per realitzar “commits” i millorar el codi de manera directa.
 Per obtenir informació sobre com crear i aplicar els “patches”, podeu visitar [aquest enllaç]( https://www.jetbrains.com/help/idea/using-patches.html).
+
+
+# Codi de conducta
+
+Aquest codi de conducta descriu les expectatives que té JetBrains per a tots aquells que participen en els seus projectes i comunitats de codi obert (programes comunitaris), així com les conseqüències d'un comportament inacceptable.
+
+## Com comportar-se
+S'esperen i demanen els següents comportaments per part de tots els membres que formen la comunitat:
+
+* Participar d'una manera autèntica i activa.
+
+* Exercitar la consideració, el respecte i l'empatia en les teves accions.
+
+* Abstenir-se de comportaments i discursos degradants, discriminatoris o assetjants.
+
+* Els desacords sobre les coses estan bé, el comportament argumentatiu o el “troll” no.
+
+
+## Com no comportar-se
+
+
+* No s’han de realitzar amenaces de violència ni utilitzar llenguatge violent dirigit cap a una altra persona.
+
+* No s’han de fer bromes de naturalesa masclista, racista, homòfoba, transfòbica o discriminatòria.
+
+* No s’ha de publicar ni mostrar material sexualment explícit o violent.
+
+* No s’ha de publicar o amenaçar en publicar informació d'identificació personal d'altres persones ("doxing").
+
+* No s’han de fer insults, especialment els relacionats amb el gènere, l'orientació sexual, la raça, la religió o la discapacitat.
+
+* No advoquis ni fomentes cap dels comportaments anteriors.
+
+És important tenir en compte que les comunitats en línia reuneixen persones de moltes cultures i orígens diferents. S’ha d’entendre que, de vegades, la combinació de diferències culturals i juntament amb la interacció en línia pot provocar malentesos. Per això és molt important tenir empatia.
+
+## Com informar de problemes
+
+Si algú està actuant de manera inadequada o infringint aquest codi de conducta i no és receptiu als vostres comentaris o preferiu no enfrontar-vos-hi, cal posar-se en contacte amb JetBrains a través de codeofconduct@jetbrains.com
+
+## Conseqüències d'un comportament inacceptable
+
+No es tolerarà un comportament inacceptable de cap membre de la comunitat. S'espera que qualsevol persona a la qual se li demani aturar un comportament inacceptable ho faci de manera immediata. Si un membre de la comunitat té un comportament inacceptable, JetBrains i/o els organitzadors de la comunitat poden prendre qualsevol acció que considerin adequada, fins i tot una prohibició temporal o l'expulsió permanent de la comunitat sense avís previ.
+
+## Llicència i atribució
+
+La llicència es basa en el Codi de conducta de Citizen, distribuït per Stumptown Syndicate sota una llicència [Creative Commons Attribution-ShareAlike]( https://creativecommons.org/licenses/by-sa/4.0/).
