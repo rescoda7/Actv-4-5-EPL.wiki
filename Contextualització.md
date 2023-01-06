@@ -33,7 +33,9 @@ A continuació, es mostra un llistat de les principals característiques de PyCh
 
 # Objectius i motivacions
 
-L'objectiu principal de PyCharm és **optimitzar el desenvolupament a Python** i generar un entorn on s'integrin tots els elements necessaris per construir des d'aplicacions senzilles fins a projectes de gran envergadura.
+* **Optimitzar el desenvolupament a Python** i generar un entorn on s'integrin tots els elements necessaris per construir des d'aplicacions senzilles fins a projectes de gran envergadura.
+
+* Perfeccionar altres entorns integrats de desenvolupament (IDEs) ja existents com Eclipse, KDevelop o Wing, millorant la interacció amb l'usuari i afegint algunes funcionalitats.
 
 
 # Història
