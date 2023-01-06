@@ -78,7 +78,7 @@ S'esperen i demanen els següents comportaments per part de tots els membres que
 
 * No advoquis ni fomentes cap dels comportaments anteriors.
 
-És important tenir en compte que les comunitats en línia reuneixen persones de moltes cultures i orígens diferents. S’ha d’entendre que, de vegades, la combinació de diferències culturals i juntament amb la interacció en línia pot provocar malentesos. Per això és molt important tenir empatia.
+És important tenir en compte que les comunitats en línia reuneixen persones de moltes cultures i orígens diferents. S’ha d’entendre que, de vegades, la combinació de diferències culturals amb la interacció en línia pot provocar malentesos. Per això és molt important tenir empatia.
 
 ## Com informar de problemes
 
