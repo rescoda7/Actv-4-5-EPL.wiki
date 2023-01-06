@@ -26,6 +26,11 @@ Existeixen dues maneres de contribuir amb el projecte:
 
 ## Notificació d'errors o *bugs*
 
+Els informes de notificació d’errors són molt útils per als desenvolupadors de qualsevol projecte. Aquest tipus d’aportació és senzilla de realitzar i presenta una gran agilitat. 
+
+En cas que es detecti qualsevol problema, es pot contactar amb els desenvolupadors i fer-los-hi arribar una notificació que contingui una descripció del mateix, els passos per reproduir-lo i tota aquella informació que pugui ser útil per a la seva resolució. Cal presentar la notificació del problema detectat mitjançant YouTrack, l’eina pròpia de JetBrains que, entre altres coses, s’utilitza per fer el seguiment dels errors.
+
+Abans de notificar un problema, és recomanable revisar els que ja conté la plataforma per veure si n’hi ha algun que coincideix i, d’aquesta manera, evitar duplicitats. Donat el cas, es pot votar la notificació d’error per fer saber als desenvolupadors que també ens hem trobat amb el mateix problema.
 
 
 ## Aportacions i modificacions de codi
