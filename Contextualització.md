@@ -35,7 +35,7 @@ A continuació, es mostra un llistat de les principals característiques de PyCh
 
 * **Optimitzar el desenvolupament a Python** i generar un entorn on s'integrin tots els elements necessaris per construir des d'aplicacions senzilles fins a projectes de gran envergadura.
 
-* Perfeccionar altres entorns integrats de desenvolupament (IDEs) ja existents com Eclipse, KDevelop o Wing, millorant la interacció amb l'usuari i afegint noves funcionalitats.
+* Perfeccionar altres entorns integrats de desenvolupament (IDEs) ja existents com PyDev (Eclipse) o l'IDE Komodo (ActiveState) millorant la interacció amb l'usuari i afegint noves funcionalitats.
 
 
 # Història
