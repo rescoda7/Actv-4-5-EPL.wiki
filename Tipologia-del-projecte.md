@@ -9,28 +9,28 @@ El projecte comunitari es basa en una evolució natural d'un projecte monàrquic
 
 L'estructura social d'aquest projecte està sustentada en una **democràcia basada en el consens**.
 
-La presa de decisions d'aquest tipus d'estructura social es fa democraticament entre tots els col·laboradors i les seves contribucions són revisades exhaustivament per tots ells.
+La presa de decisions d'aquest tipus d'estructura social es fa democràticament entre tots els col·laboradors i les seves contribucions són revisades exhaustivament per tots ells.
 
-Pel que fa la resolució de conflictes, si s'escau, una comitè directiu de membres sèniors serà l'encarregat de decidir la direcció estratègica a seguir en cada cas.
+Pel que fa a la resolució de conflictes, si s'escau, un comitè directiu de membres sèniors serà l'encarregat de decidir la direcció estratègica a seguir en cada cas.
 
 Aquest model treballa amb unes eines de suport molt actives, com llistes de correus, fòrums, rastrejadors d'errors, etc.
 
 
 # Contribució al projecte
 
-És molt important tenir en compte que abans de fer cap tipus de contribució al projecte, cal haver llegit el **codi de conducta** de la companyia (que podreu consultar al següent punt). A més, si la contribució que es decideix realitzar conté codi, és molt recomanable seguir les [**directrius de codificació de la plataforma IntelliJ**](https://plugins.jetbrains.com/docs/intellij/intellij-coding-guidelines.html), cosa que facilitarà que l'equip de desenvolupament de JetBrains revisi el codi i accepti el canvis sol·licitats.
+És molt important tenir en compte que abans de fer cap mena de contribució al projecte, cal haver llegit el **codi de conducta** de la companyia (que podreu consultar al següent punt). A més, si la contribució que es decideix realitzar conté codi, és molt recomanable seguir les [**directrius de codificació de la plataforma IntelliJ**](https://plugins.jetbrains.com/docs/intellij/intellij-coding-guidelines.html), cosa que facilitarà que l'equip de desenvolupament de JetBrains revisi el codi i accepti els canvis sol·licitats.
 
 A continuació, es mostra un llistat de les formes més comunes de contribuir al projecte. Per consultar altres mètodes de contribució, podeu visitar [aquest enllaç](https://plugins.jetbrains.com/docs/intellij/platform-contributions.html).
 
 ## Participar en grups de notícies i fòrums
 
-Existeixen diversos fòrums comunitaris i grups de notícies per poder parlar dels productes i serveis oferits per la plataforma IntelliJ (entres els quals es troba PyCharm). Els fòrums són una font excel·lent per als usuaris i col·laboradors interessats en tenir debats tècnics, respondre preguntes o resoldre problemes per als nouvinguts.
+Existeixen diversos fòrums comunitaris i grups de notícies per poder parlar dels productes i serveis oferits per la plataforma IntelliJ (entres els quals es troba PyCharm). Els fòrums són una font excel·lent per als usuaris i col·laboradors interessats a tenir debats tècnics, respondre preguntes o resoldre problemes per als nouvinguts.
 
 ## Enviar una notificació d'error
 
 Les notificacions d’errors són molt útils per als desenvolupadors de qualsevol projecte. Aquest tipus d’aportació és senzilla de realitzar i presenta una gran agilitat. 
 
-En cas que es detecti qualsevol problema, es pot contactar amb els desenvolupadors i fer-los-hi arribar una notificació que contingui una descripció del mateix, els passos per reproduir-lo i tota aquella informació que pugui ser útil per a la seva resolució. Cal presentar la notificació del problema detectat mitjançant [YouTrack](https://youtrack.jetbrains.com/issues/IDEA?_gl=1*xo8ezg*_ga*OTg4MzI3NjkuMTY2NjE4NjYxOA..*_ga_9J976DJZ68*MTY3MzAyNTA4MC4zMS4xLjE2NzMwMjUwOTMuNDcuMC4w&_ga=2.223180251.1754745641.1672826990-98832769.1666186618&_gac=1.222029418.1672967049.CjwKCAiAh9qdBhAOEiwAvxIok9_qzTenW1TuXcejBZ74Lxq-nN0pD8o9BvCjVesaA8MyJOBRGkNMwBoCtUQQAvD_BwE), l’eina pròpia de JetBrains que, entre altres coses, s’utilitza per fer el seguiment dels errors.
+En cas que es detecti qualsevol problema, es pot contactar amb els desenvolupadors i fer-los-hi arribar una notificació que contingui una descripció d'aquest, els passos per reproduir-lo i tota aquella informació que pugui ser útil per a la seva resolució. Cal presentar la notificació del problema detectat mitjançant [YouTrack](https://youtrack.jetbrains.com/issues/IDEA?_gl=1*xo8ezg*_ga*OTg4MzI3NjkuMTY2NjE4NjYxOA..*_ga_9J976DJZ68*MTY3MzAyNTA4MC4zMS4xLjE2NzMwMjUwOTMuNDcuMC4w&_ga=2.223180251.1754745641.1672826990-98832769.1666186618&_gac=1.222029418.1672967049.CjwKCAiAh9qdBhAOEiwAvxIok9_qzTenW1TuXcejBZ74Lxq-nN0pD8o9BvCjVesaA8MyJOBRGkNMwBoCtUQQAvD_BwE), l’eina pròpia de JetBrains que, entre altres coses, s’utilitza per fer el seguiment dels errors.
 
 Abans de notificar un problema, és recomanable revisar els que ja conté la plataforma per veure si n’hi ha algun que coincideix i, d’aquesta manera, evitar duplicitats. Donat el cas, es pot votar la notificació d’error per fer saber als desenvolupadors que també ens hem trobat amb el mateix problema.
 
