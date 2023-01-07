@@ -8,7 +8,7 @@ Pel que fa al model de negoci, utilitza l’anomenat Freemium, el qual ofereix u
 
 També voldríem destacar que l'eina principal de comunicació, documentació i seguiment d'errors que utilitzen els desenvolupadors, no només de PyCharm sinó de la resta de productes i serveis que brinda la companyia JetBrains, és YouTrack, una eina pròpia de JetBrains que té l'objectiu de planificar projectes, definir tasques, crear esprints i fluxos de treball, fer seguiment i crear informes de l'activitat.
 
-Respecte a l’estructura social d’aquest projecte, cal destacar que està sustentada en una democràcia basada en el consens, per tant, la presa de decisions es fa democràticament entre tots els col·laboradors.
+Respecte l’estructura social d’aquest projecte, cal destacar que està sustentada en una democràcia basada en el consens, per tant, la presa de decisions es fa democràticament entre tots els col·laboradors.
 
 Pel que fa la contribució al projecte, es pot fer de diverses formes. Algunes de les més comunes són la participació en grups de notícies i fòrums, l’enviament de notificacions d’error o mitjançant l’elaboració de *plugins*, entre altres.
 
