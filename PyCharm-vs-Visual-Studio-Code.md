@@ -1,4 +1,4 @@
-**Visual Studio Code**, de la mateixa maner que PyCharm, és un editor de codi font que suporta el llenguatge de programació Python. És programari lliure i multiplataforma, està disponible per a Windows, GNU/Linux i macOS. A més, també té una bona integració amb Git, compta amb suport per a depuració de codi, i disposa d'un gran nombre d'extensions.
+**Visual Studio Code**, de la mateixa manera que PyCharm, és un editor de codi font que suporta el llenguatge de programació Python (entre altres). És programari lliure i multiplataforma, ja que està disponible per a Windows, GNU/Linux i macOS. A més, també té una bona integració amb Git, compta amb suport per a depuració de codi i disposa d'un gran nombre d'extensions.
 
 ## Característiques conjuntes.
 
@@ -24,7 +24,7 @@
 
 * Pot entendre que els fitxers emmagatzemats a la carpeta de plantilles són plantilles, cosa que significa que les plantilles i les vistes es completen automàticament.
 
-* El seu procés d'instal·lació senzill és molt senzill.
+* El seu procés d'instal·lació és molt senzill.
 
 * La seva integració amb VCS (Version Control Systems) ajuda a mantenir un historial de cada fitxer.
 
@@ -42,19 +42,19 @@
 
 * És lleuger ja que no necessita gaire espai.
 
-* És gratuït; per tant, és accessible per a tots els programadors i fins i tot organitzacions.
+* És completament gratuït, per tant, és accessible per a tots els programadors i fins i tot organitzacions.
 
 * És compatible amb aplicacions d'escriptori i disposa d'una excel·lent eina per a tecnologies de llocs web.
 
-* Té un marcador de sintaxi disponible per a gairebé tots els llenguatges de programació.´
+* Té un marcador de sintaxi disponible per a gairebé tots els llenguatges de programació.
 
-* Té moltes extensions de complements que amplien la funcionalitat.
+* Té moltes extensions de complements que amplien la seva funcionalitat.
 
 * Està ben documentat.
 
 ## Desmèrits de Visual Studio Code
 
-* Consumeix bateria en poc temps.
+* Consumeix molta bateria en poc temps.
 
 * No es poden obrir diferents finestres del mateix projecte.
 
@@ -62,7 +62,7 @@
 
 PyCharm o VSCode, quin funciona millor? Bé, quan està en mode inactiu, PyCharm utilitza aproximadament 1 GB de memòria, mentre que VS Code utilitza aproximadament 350 MB. En rendiment, Visual Studio Code supera a PyCharm.
 
-La raó és que no actua com un IDE complet, sinó com un simple editor de text, el temps inicial és menor, el consum de memòria és menor i, en termes de capacitat de resposta, també és millor.
+La raó és que no actua com un IDE complet, sinó com un simple editor de text. A més, el consum de memòria és menor i disposa d'una millor capacitat de resposta.
 
 ## Extensibilitat
 
@@ -70,10 +70,10 @@ PyCharm pertany a la família d'IDEs de JetBrains i té al voltant de 3.000 exte
 
 D'altra banda, Visual Studio Code és un editor bàsic que es pot canviar per ser un IDE utilitzant extensions. El suport de Python és només una extensió. Té extensions per tot i un desenvolupador pot crear les seves pròpies.
 
-Per tant, es pot dir que Visual Studio Code és més extensible que PyCharm.
+Per tant, es podria dir que Visual Studio Code és més extensible que PyCharm.
 
 ## Conclusió: PyCharm o Visual Studio Code?
 
-PyCharm és una eina excel·lent amb moltes funcions de desenvolupament de Python, però la majoria d'aquestes també estan disponibles a VSCode. Així que es pot arribar a la conclusió de que Visual Studio Code és millor que PyCharm en termes de rendiment, extensibilitat i facilitat d'ús.
+PyCharm és una eina excel·lent amb moltes funcions de desenvolupament de Python, però la majoria d'aquestes també estan disponibles a Visual Studio Code. Així doncs, es pot arribar a la conclusió que Visual Studio Code és millor que PyCharm en termes de rendiment, extensibilitat i facilitat d'ús.
 
 **ATENCIÓ: Aquest text representa l'opinió de l'autor i, no necessàriament, vol dir ser la “veritat absoluta”.**
