@@ -14,4 +14,4 @@ Pel que fa la contribució al projecte, es pot fer de diverses formes. Algunes d
 
 Respecte la seva comunitat, podem dir que és de mida gran ja que compta amb més de 800 contribuïdors.
 
-Per últim, pel que fa a la comparativa entre PyCharm i Visual Studio Code, hem arribat a la conclusió que Visual Studio Code és millor que PyCharm en termes de rendiment, extensibilitat i facilitat d’ús. No obstant, PyCharm també està considerat com un del entorns de desenvolupament integrats més potent i útils al nostre abast.
+Per últim, pel que fa a la comparativa entre PyCharm i Visual Studio Code, hem arribat a la conclusió que Visual Studio Code és millor que PyCharm en termes de rendiment, extensibilitat i facilitat d’ús. No obstant, PyCharm també està considerat com un del entorns de desenvolupament integrats més potents i útils al nostre abast.
