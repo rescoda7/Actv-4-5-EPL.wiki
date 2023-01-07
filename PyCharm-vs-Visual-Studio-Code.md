@@ -76,4 +76,4 @@ Per tant, es podria dir que Visual Studio Code és més extensible que PyCharm.
 
 PyCharm és una eina excel·lent amb moltes funcions de desenvolupament de Python, però la majoria d'aquestes també estan disponibles a Visual Studio Code. Així doncs, es pot arribar a la conclusió que Visual Studio Code és millor que PyCharm en termes de rendiment, extensibilitat i facilitat d'ús.
 
-**ATENCIÓ: Aquest text representa l'opinió de l'autor i, no necessàriament, vol dir ser la “veritat absoluta”.**
+**ATENCIÓ: Aquest text representa l'opinió de l'autor, cosa que no significa que sigui la “veritat absoluta”.**
