@@ -1,6 +1,6 @@
 **Visual Studio Code**, de la mateixa manera que PyCharm, és un editor de codi font que suporta el llenguatge de programació Python (entre altres). És programari lliure i multiplataforma, ja que està disponible per a Windows, GNU/Linux i macOS. A més, també té una bona integració amb Git, compta amb suport per a depuració de codi i disposa d'un gran nombre d'extensions.
 
-## Característiques conjuntes.
+## Característiques conjuntes
 
 * Finalització de codi intel·ligent.
 
