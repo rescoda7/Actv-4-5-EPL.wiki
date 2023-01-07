@@ -81,7 +81,7 @@ A continuació, es mostren algunes de les principals característiques que té a
 
 * Permet recompensar els usuaris que accedeixin a la versió Premium amb contingut de valor que ja ha estat testejat per ells mateixos. El client coneix el que paga.
 
-* La marca serà molt més reconeguda i recomanada. Especialment per aquelles persones que paguin el cost de totes les seves funcionalitats.
+* La marca serà molt més reconeguda i recomanada, especialment, per aquelles persones que paguin el cost de totes les seves funcionalitats.
 
 * Ofereix visibilitat davant de nous nínxols de mercat. La part gratuïta atraurà mirades i, per tant, augmentaran les possibilitats que més persones vulguin disposar del paquet complet i el comprin.
 
