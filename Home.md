@@ -1,3 +1,1 @@
 Aquest espai virtual està destinat a l'investigació de **PyCharm**, un entorn integrat de desenvolupament (IDE) dedicat a la creació de software a partir del llenguatge de programació Python.
-
-<a rel="license" href="http://creativecommons.org/licenses/by/4.0/"><img alt="Licencia Creative Commons" style="border-width:0" src="https://i.creativecommons.org/l/by/4.0/88x31.png" /></a><br />Aquesta obra està distribuïda sota una <a rel="license" href="http://creativecommons.org/licenses/by/4.0/">Llicència Creative Commons Atribució 4.0 Internacional</a>.
