@@ -30,7 +30,7 @@
 
 * Té dreceres productives.
 
-## Demèrits de PyCharm
+## Desmèrits de PyCharm
 
 * La versió de pagament és força cara.
 
