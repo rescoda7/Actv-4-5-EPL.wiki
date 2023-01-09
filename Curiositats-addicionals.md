@@ -14,7 +14,7 @@ Aquest entorn integrat de desenvolupament està destinat a la creació de softwa
 * **2020 Top Rated Integrated Development Environment Software** (IntelliJ IDEA, PyCharm, WebStorm): IntelliJ IDEA, PyCharm i WebStorm van guanyar un premi per obtenir excel·lents valoracions de satisfacció per part dels clients.
 
 
-# Empreses que utilitzen productes i serveis de Jetbrains
+# Empreses que utilitzen productes i serveis de JetBrains
 
 Moltes de les empreses i persones més dinàmiques del món troben que les eines de JetBrains les fan més creatives i efectives. Més de 12.800.000 de desenvolupadors utilitzen ja els seus productes i 164.000 s'hi uneixenn cada mes.
 
