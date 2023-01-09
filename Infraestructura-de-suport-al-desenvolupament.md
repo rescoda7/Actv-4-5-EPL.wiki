@@ -30,7 +30,7 @@ YouTrack també inclou vies de comunicació, com ara correus electrònics, centr
 Per fer-se amb els seus serveis o obtenir més informació sobre aquesta eina, podeu visitar la seva pàgina oficial en [aquest enllaç](https://www.jetbrains.com/youtrack/).
 
 
-# Eines de control de versions
+# Eina de control de versions
 
 L'eina de control de versions que utilitzen els desenvolupadors de PyCharm i, en general, de la resta de productes i serveis oferits per la companyia, és **Git**.
 
